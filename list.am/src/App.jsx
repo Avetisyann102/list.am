@@ -1,17 +1,27 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/header/header";
 import Footer from "./components/footer/footer";
+import Home from "./pages/home.jsx";
+import Information from "./pages/Information.jsx";
 import "./App.css";
 
-export default function App() {
+function App() {
   return (
-    <div className="min-h-screen flex flex-col">
-      <Header />
+    <BrowserRouter>
+      <div className="min-h-screen flex flex-col">
+        <Header />
 
-      <main className="flex-1">
-        {/* Էջի բովանդակությունը */}
-      </main>
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/information" element={<Information />} />
+          </Routes>
+        </main>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 }
+
+export default App;
