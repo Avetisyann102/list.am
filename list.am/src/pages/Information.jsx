@@ -1,6 +1,6 @@
 function Information() {
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-100">
+    <div className="flex items-center justify-center min-h-screen bg-white">
     <div className="p-8">
       <h1 className="text-2xl font-bold mb-4">Ընդհանուր տեղեկություններ</h1>
       <p className="text-black hover:text-blue-500">Մեր մասին</p>
