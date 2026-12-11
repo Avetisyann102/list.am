@@ -23,12 +23,7 @@ function Header() {
             <a href="#" className="text-white border border-blue-500 bg-blue-500 hover:bg-blue-400 hover:text-white px-4 py-2 rounded ml-2">Տեղադրել հայտարարություն</a>
         </div>
       </div>
-      <div className="w-full h-16 bg-white flex items-center justify-between px-4 gap-10">
-        <div className="flex gap-10 w-full">
-            <a href="#" className="text-blue-500 border border-blue-50 bg-blue-50 hover:text-blue-500 px-4 py-2 rounded">Բաժիններ</a>
-            <input type="text" placeholder="Որոնել" className="border border-gray-100 bg-gray-200 hover:border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent rounded px-4 py-2 w-full h-[50px]" />
-        </div>
-      </div>
+      
     </header>
   )
 }
