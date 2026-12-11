@@ -1,15 +1,10 @@
-import { useState } from 'react'
-import Header from './components/header/header'
-import './App.css'
+import Header from "./components/header/header";
+import "./App.css";
 
-function App() {
-
+export default function App() {
   return (
-    <>
+    <div>
       <Header />
-      <p>aaaaaa</p>
-    </>
-  )
+    </div>
+  );
 }
-
-export default App
