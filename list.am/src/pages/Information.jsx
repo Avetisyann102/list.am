@@ -1,162 +1,93 @@
-
 function Information() {
-  const columns = [
-    [
-      {
-        title: "Ընդհանուր տեղեկություններ",
-        links: [
-          "Մեր մասին",
-          "Հաճախակի տրվող հարցեր",
-          "Հայտարարությունների հրապարակման կանոններ",
-          "Օգտագործման պայմաններ",
-          "Գաղտնիության քաղաքականություն",
-        ],
-      },
-      {
-        title: "Աշխատանք հայտարարությունների հետ",
-        links: [
-          "Ինչպե՞ս պատասխանել հայտարարությանը",
-          "Նախընտրած",
-          "Ինչպե՞ս տեղադրել հայտարարություն",
-          "Անվճար հայտարարությունների տեղադրման լիմիտներ",
-          "Հայտարարությունների կառավարում",
-          "Հայտարարությունների ապաակտիվացում",
-          "Հայտարարությունների մոդերացիա",
-          "Ինչո՞ւ են հեռացվում կամ արգելափակվում հայտարարությունները",
-          "Ինչպե՞ս տեղեկացնել խախտման մասին",
-        ],
-      },
-    ],
-    [
-      {
-        title: "Առցանց ամրագրում",
-        links: [
-          "Ի՞նչ է առցանց ամրագրումը",
-          "Հյուրերի համար",
-          "Վարձատուների համար",
-          "Խնդիրների լուծում",
-        ],
-      },
-      {
-        title: "Գնել առաքումով",
-        links: [
-          "Հաճախակի տրվող հարցեր",
-          "Հաճախակի տրվող հարցեր վաճառողների համար",
-          "Վերադարձի և փոխանակման քաղաքականություն",
-          "Հրապարակային օֆերտա",
-        ],
-      },
-      {
-        title: "Հավելյալ ծառայություններ",
-        links: [
-          "Թոփ հայտարարություններ",
-          "Տեղադրել Գլխավոր Էջում",
-          "Հայտարարությունների պիտակներ",
-          "Հաշվի տեսակները",
-          "Հայտարարությունների փաթեթներ",
-        ],
-      },
-      {
-        title: "Խորհուրդներ վաճառողներին",
-        links: [
-          "Ինչպես արդյունավետ վաճառել List-ում",
-          "Ինչպե՞ս են կապվում գնորդն ու վաճառողը",
-          "Ի՞նչ անել, եթե ապրանքը երկար ժամանակ չի վաճառվում",
-        ],
-      },
-      {
-        title: "Վճարումներ",
-        links: [
-          "Վճարում վճարային տերմինալների միջոցով",
-          "Վճարում բանկային քարտով",
-          "Այլ վճարման մեթոդներ",
-          "Դրամական միջոցների վերադարձ",
-        ],
-      },
-    ],
-    [
-      {
-        title: "Գովազդային արշավներ",
-        links: [
-          "List գովազդի կանոններ",
-          "List Գովազդի մասին",
-        ],
-      },
-      {
-        title: "Իմ էջը",
-        links: [
-          "Գրանցում",
-          "Իմ հայտարարությունները",
-          "Հաղորդագրություններ",
-          "List.am-ի Դրամապանակը",
-          "Կարգավորումներ",
-          "Հաշվի կառավարում",
-        ],
-      },
-      {
-        title: "Անվտանգություն",
-        links: [
-          "Ինչպես անվտանգ վաճառել",
-          "Ինչպես անվտանգ գնել",
-          "Աշխատանքի անվտանգ որոնում",
-          "Ինչպե՞ս անվտանգ փնտրել անշարժ գույք",
-          "SMS և հեռախոսային խաբեություն",
-          "Արտասահմանյան խաբեբաներ",
-          "Ինչպիսի քայլեր է ձեռնարկում List.am-ը օգտատերերի անվտանգության համար",
-          "Ինքնության նույնականացում",
-        ],
-      },
-      {
-        title: "Հետադարձ կապ",
-        links: [],
-      },
-    ],
-  ];
-
   return (
-    <main className="min-h-screen bg-[#f5f6f8] px-4 py-10">
-      <div className="mx-auto max-w-7xl">
-
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-800">
-            Տեղեկանք
-          </h1>
-          <p className="mt-2 text-sm text-gray-500">
-            Այստեղ կարող եք գտնել անհրաժեշտ տեղեկությունները և պատասխանները։
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 items-start gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {columns.map((column, index) => (
-            <div key={index} className="flex flex-col gap-6">
-              {column.map((section) => (
-                <section
-                  key={section.title}
-                  className="rounded-xl border border-gray-100 bg-white p-6 shadow-sm transition duration-300 hover:shadow-md"
-                >
-                  <h2 className="mb-4 border-b border-gray-100 pb-3 text-lg font-bold text-gray-800">
-                    {section.title}
-                  </h2>
-
-                  <div className="flex flex-col gap-3">
-                    {section.links.map((link) => (
-                      <a
-                        key={link}
-                        href="#"
-                        className="text-sm leading-6 text-gray-600 transition duration-200 hover:translate-x-1 hover:text-blue-600"
-                      >
-                        {link}
-                      </a>
-                    ))}
-                  </div>
-                </section>
-              ))}
-            </div>
-          ))}
-        </div>
-
-      </div>
-    </main>
+    <div className="flex items-center justify-center min-h-screen bg-white">
+    <div className="p-8">
+      <h1 className="text-2xl font-bold mb-4">Ընդհանուր տեղեկություններ</h1>
+      <p className="text-black hover:text-blue-500">Մեր մասին</p>
+      <p className="text-black hover:text-blue-500">Հաճախակի տրվող հարցեր</p>
+      <p className="text-black hover:text-blue-500">Հայտարարությունների 
+        հրապարակման կանոններ</p>
+      <p className="text-black hover:text-blue-500">Օգտագործման պայմաններ</p>
+      <p className="text-black hover:text-blue-500">Գաղտնիության քաղաքականություն</p>
+      <h1 className="text-2xl font-bold mb-4">Աշխատանք 
+        հայտարարությունների հետ</h1>
+        <p className="text-black hover:text-blue-500">Ինչպե՞ս պատասխանել հայտարարությանը</p>
+        <p className="text-black hover:text-blue-500">Նախընտրած</p>
+        <p className="text-black hover:text-blue-500">Ինչպե՞ս տեղադրել հայտարարություն</p>
+        <p className="text-black hover:text-blue-500">Անվճար հայտարարությունների 
+            տեղադրման լիմիտներ</p>
+        <p className="text-black hover:text-blue-500">Հայտարարությունների կառավարում</p>
+        <p className="text-black hover:text-blue-500">Հայտարարությունների 
+            ապաակտիվացում</p>
+        <p className="text-black hover:text-blue-500">Հայտարարությունների մոդերացիա</p>
+        <p className="text-black hover:text-blue-500">Ինչո՞ւ են հեռացվում կամ 
+            արգելափակվում 
+            հայտարարությունները</p>
+        <p className="text-black hover:text-blue-500">Ինչպե՞ս տեղեկացնել խախտման 
+            մասին</p>
+    </div>
+    <div className="p-8">
+        <h1 className="text-2xl font-bold mb-4">Առցանց ամրագրում</h1>
+        <p className="text-black hover:text-blue-500">Ի՞նչ է առցանց ամրագրումը</p>
+        <p className="text-black hover:text-blue-500">Հյուրերի համար</p>
+        <p className="text-black hover:text-blue-500">Վարձատուների համար</p>
+        <p className="text-black hover:text-blue-500">Խնդիրների լուծում</p>
+        <h1 className="text-2xl font-bold mb-4">Գնել առաքումով</h1>
+        <p className="text-black hover:text-blue-500">Հաճախակի տրվող հարցեր</p>
+        <p className="text-black hover:text-blue-500">Հաճախակի տրվող հարցեր 
+            վաճառողների համար</p>
+        <p className="text-black hover:text-blue-500">Վերադարձի և փոխանակման 
+            քաղաքականություն</p>
+        <p className="text-black hover:text-blue-500">Հրապարակային օֆերտա</p>
+        <h1 className="text-2xl font-bold mb-4">Հավելյալ ծառայություններ</h1>
+        <p className="text-black hover:text-blue-500">Թոփ հայտարարություններ</p>
+        <p className="text-black hover:text-blue-500">Տեղադրել Գլխավոր Էջում</p>
+        <p className="text-black hover:text-blue-500">Հայտարարությունների պիտակներ</p>
+        <p className="text-black hover:text-blue-500">Հաշվի տեսակները</p>
+        <p className="text-black hover:text-blue-500">Հայտարարությունների փաթեթներ</p>
+        <h1 className="text-2xl font-bold mb-4">Խորհուրդներ վաճառողներին</h1>
+        <p className="text-black hover:text-blue-500">Ինչպես արդյունավետ վաճառել List-
+            ում</p>
+        <p className="text-black hover:text-blue-500">Ինչպե ՞ս են կապվում գնորդն ու 
+            վաճառողը</p>
+        <p className="text-black hover:text-blue-500">Ի ՞ նչ անել, եթե ապրանքը երկար 
+            ժամանակ չի վաճառվում</p>
+        <h1 className="text-2xl font-bold mb-4">Վճարումներ</h1>
+        <p className="text-black hover:text-blue-500">Վճարում վճարային տերմինալների 
+            միջոցով</p>
+        <p className="text-black hover:text-blue-500">Վճարում բանկային քարտով</p>
+        <p className="text-black hover:text-blue-500">Այլ վճարման մեթոդներ</p>
+        <p className="text-black hover:text-blue-500">Դրամական միջոցների վերադարձ</p>
+    </div>
+    <div className="p-8">
+        <h1 className="text-2xl font-bold mb-4">Գովազդային արշավներ</h1>
+        <p className="text-black hover:text-blue-500">List գովազդի կանոններ</p>
+        <p className="text-black hover:text-blue-500">List Գովազդի մասին</p>
+        <h1 className="text-2xl font-bold mb-4">Իմ էջը</h1>
+        <p className="text-black hover:text-blue-500">Գրանցում</p>
+        <p className="text-black hover:text-blue-500">Իմ հայտարարությունները</p>
+        <p className="text-black hover:text-blue-500">Հաղորդագրություններ</p>
+        <p className="text-black hover:text-blue-500">List.am-ի Դրամապանակը</p>
+        <p className="text-black hover:text-blue-500">Կարգավորումներ</p>
+        <p className="text-black hover:text-blue-500">Հաշվի կառավարում</p>
+        <h1 className="text-2xl font-bold mb-4">Անվտանգություն</h1>
+        <p className="text-black hover:text-blue-500">Ինչպես անվտանգ վաճառել</p>
+        <p className="text-black hover:text-blue-500">Ինչպես անվտանգ գնել</p>
+        <p className="text-black hover:text-blue-500">Աշխատանքի անվտանգ որոնում</p>
+        <p className="text-black hover:text-blue-500">Ինչպե՞ս անվտանգ փնտրել անշարժ 
+            գույք</p>
+        <p className="text-black hover:text-blue-500">SMS և հեռախոսային խաբեություն</p>
+        <p className="text-black hover:text-blue-500">Արտասահմանյան խաբեբաներ</p>
+        <p className="text-black hover:text-blue-500">Ինչպիսի քայլեր է ձեռնարկում List.am-
+            ը օգտատերերի անվտանգության 
+            համար</p>
+        <p className="text-black hover:text-blue-500">Ինքնության նույնականացում</p>
+        <h1 className="text-2xl font-bold mb-4 text-black hover:text-blue-500">Հետադարձ կապ</h1>
+    </div>
+        
+            
+        
+    </div>
   );
 }
 
