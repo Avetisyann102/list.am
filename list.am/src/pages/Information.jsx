@@ -59,7 +59,31 @@ function Information() {
         <p className="text-black hover:text-blue-500">Այլ վճարման մեթոդներ</p>
         <p className="text-black hover:text-blue-500">Դրամական միջոցների վերադարձ</p>
     </div>
-    
+    <div className="p-8">
+        <h1 className="text-2xl font-bold mb-4">Գովազդային արշավներ</h1>
+        <p className="text-black hover:text-blue-500">List գովազդի կանոններ</p>
+        <p className="text-black hover:text-blue-500">List Գովազդի մասին</p>
+        <h1 className="text-2xl font-bold mb-4">Իմ էջը</h1>
+        <p className="text-black hover:text-blue-500">Գրանցում</p>
+        <p className="text-black hover:text-blue-500">Իմ հայտարարությունները</p>
+        <p className="text-black hover:text-blue-500">Հաղորդագրություններ</p>
+        <p className="text-black hover:text-blue-500">List.am-ի Դրամապանակը</p>
+        <p className="text-black hover:text-blue-500">Կարգավորումներ</p>
+        <p className="text-black hover:text-blue-500">Հաշվի կառավարում</p>
+        <h1 className="text-2xl font-bold mb-4">Անվտանգություն</h1>
+        <p className="text-black hover:text-blue-500">Ինչպես անվտանգ վաճառել</p>
+        <p className="text-black hover:text-blue-500">Ինչպես անվտանգ գնել</p>
+        <p className="text-black hover:text-blue-500">Աշխատանքի անվտանգ որոնում</p>
+        <p className="text-black hover:text-blue-500">Ինչպե՞ս անվտանգ փնտրել անշարժ 
+            գույք</p>
+        <p className="text-black hover:text-blue-500">SMS և հեռախոսային խաբեություն</p>
+        <p className="text-black hover:text-blue-500">Արտասահմանյան խաբեբաներ</p>
+        <p className="text-black hover:text-blue-500">Ինչպիսի քայլեր է ձեռնարկում List.am-
+            ը օգտատերերի անվտանգության 
+            համար</p>
+        <p className="text-black hover:text-blue-500">Ինքնության նույնականացում</p>
+        <h1 className="text-2xl font-bold mb-4 text-black hover:text-blue-500">Հետադարձ կապ</h1>
+    </div>
         
             
         
