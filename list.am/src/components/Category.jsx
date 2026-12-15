@@ -14,6 +14,10 @@ let data=[
         title:"Պահեստամասեր և աքսեսուարներ",
         url:"https://www.list.am/img/redesign/home/tiles/new-year/autoparts-2.webp"
     },
+    {
+        title:"Էլեկտրոնիկա",
+        url:"https://www.list.am/img/redesign/home/tiles/new-year/electronics-2.webp"
+    },
     
 
 
