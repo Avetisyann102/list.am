@@ -23,7 +23,9 @@ let data = [
     {
         url:"https://upa.list.am/24194.jpg"
     },
-    
+    {
+        url:"https://upa.list.am/13570.jpg"
+    }
 
 ]
 
