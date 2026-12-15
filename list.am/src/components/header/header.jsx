@@ -1,6 +1,7 @@
 import React from 'react'
+import { Link } from "react-router-dom";
 
-export default function header() {
+export default function Header() {
   return (
     <header className="flex items-center flex-col px-4">
       <div className="w-full h-16 bg-black text-white flex items-center justify-evenly px-4 gap-10">
