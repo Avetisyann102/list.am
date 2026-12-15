@@ -10,6 +10,10 @@ let data=[
         title:"Տրանսպորտ",
         url:"https://www.list.am/img/redesign/home/tiles/new-year/vehicles.webp"
     },
+    {
+        title:"Պահեստամասեր և աքսեսուարներ",
+        url:"https://www.list.am/img/redesign/home/tiles/new-year/autoparts-2.webp"
+    },
     
 
 
