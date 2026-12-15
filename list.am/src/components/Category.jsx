@@ -22,7 +22,11 @@ let data=[
         title:"Աշխատանք",
         url:"https://www.list.am/img/redesign/home/tiles/new-year/jobs.webp"
     },
-    
+    {
+        title:"Ծառայություններ",
+        url:"https://www.list.am/img/redesign/home/tiles/new-year/services.webp"
+
+    }
 
 
 ]
