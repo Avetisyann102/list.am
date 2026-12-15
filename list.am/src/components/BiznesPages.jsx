@@ -9,7 +9,12 @@ let data = [
 export default function BiznesPages() {
   return (
     <div className="bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition">
-        
+        <h1 className="text-xl font-bold mb-2 hover:text-blue-500">Բիզնես էջեր</h1>
+        <div className='flex flex-wrap gap-4'>
+            {data.map((el,i)=>(
+                <BiznesPagesCard url={el.url} key={i}/>
+            ))}
+        </div>
     </div>
   )
 }
