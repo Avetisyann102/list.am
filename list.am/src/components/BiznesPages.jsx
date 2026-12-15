@@ -5,6 +5,9 @@ let data = [
     {
         url:"https://upa.list.am/22240.jpg"
     },
+    {
+        url:"https://upa.list.am/23652.jpg"
+    },
     
 
 ]
