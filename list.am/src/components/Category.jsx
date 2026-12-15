@@ -18,6 +18,10 @@ let data=[
         title:"Էլեկտրոնիկա",
         url:"https://www.list.am/img/redesign/home/tiles/new-year/electronics-2.webp"
     },
+    {
+        title:"Աշխատանք",
+        url:"https://www.list.am/img/redesign/home/tiles/new-year/jobs.webp"
+    },
     
 
 
