@@ -200,12 +200,13 @@ const data = [
     url: "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?w=600",
     title: "Volvo",
     description: "Volvo is a Swedish automobile brand.",
-  },
+  }
 ];
 
 export default function HomeCarsCards() {
   return (
     <div className="p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <h1 className="text-2xl font-bold col-span-full">Վազքով մեքենաներ</h1>  
       
     </div>
   );
