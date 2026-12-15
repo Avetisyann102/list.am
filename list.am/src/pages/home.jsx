@@ -1,12 +1,23 @@
-import React from 'react'
-import Category from '../components/Category' 
-import BiznesPages from '../components/BiznesPages'
+import React from "react";
+import Category from "../components/Category";
+import BiznesPages from "../components/BiznesPages";
+import HomeCarsCards from "../components/HomeCarsCards";
 
 export default function Home() {
   return (
     <div>
       <Category />
-      <BiznesPages />
+
+      <div className="flex my-8">
+        <BiznesPages />
+        <img
+          className="w-75 h-auto"
+          src="https://upa.list.am/listcamp_16.jpg?v=1785775439"
+          alt=""
+        />
+      </div>
+
+      <HomeCarsCards />
     </div>
   );
 }
