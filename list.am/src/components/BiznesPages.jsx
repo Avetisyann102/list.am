@@ -2,6 +2,9 @@ import React from 'react'
 import BiznesPagesCard from './BiznesPagesCard'
 
 let data = [
+    {
+        url:"https://upa.list.am/22240.jpg"
+    },
     
 
 ]
