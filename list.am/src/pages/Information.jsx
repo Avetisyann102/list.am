@@ -1,4 +1,6 @@
-function Information() {
+import React from 'react'
+
+export default function Information() {
   return (
     <div className="flex items-center justify-center min-h-screen bg-white">
     <div className="p-8">
@@ -88,7 +90,5 @@ function Information() {
             
         
     </div>
-  );
+  )
 }
-
-export default Information;
