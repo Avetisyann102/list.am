@@ -20,7 +20,11 @@ let data = [
     {
         url:"https://upa.list.am/8414.jpg"
     },
+    {
+        url:"https://upa.list.am/24194.jpg"
+    },
     
+
 ]
 
 export default function BiznesPages() {
