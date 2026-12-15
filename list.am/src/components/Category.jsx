@@ -34,7 +34,7 @@ let data=[
 export default function Category() {
   return (
     <div>
-        <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4'>
+        <div className='grid grid-cols-2 md:grid-cols-3 p-16 lg:grid-cols-6 gap-4'>
             {data.map((el,i)=>(
                 <CategoryCard title={el.title} url={el.url} key={i}/>
             ))}
