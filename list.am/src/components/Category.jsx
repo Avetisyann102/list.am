@@ -6,6 +6,10 @@ let data=[
         title:"Անշարժ գույք",
         url:"https://www.list.am/img/redesign/home/tiles/new-year/real-estate.webp"
     },
+    {
+        title:"Տրանսպորտ",
+        url:"https://www.list.am/img/redesign/home/tiles/new-year/vehicles.webp"
+    },
     
 
 
