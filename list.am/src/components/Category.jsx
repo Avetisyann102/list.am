@@ -1,0 +1,24 @@
+import React from 'react'
+import CategoryCard from './CategoryCard'
+
+let data=[
+    {
+        title:"Անշարժ գույք",
+        url:"https://www.list.am/img/redesign/home/tiles/new-year/real-estate.webp"
+    },
+    
+
+
+]
+
+export default function Category() {
+  return (
+    <div>
+        <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4'>
+            {data.map((item,index)=>(
+                <CategoryCard key={index} title={item.title} url={item.url}/>
+            ))}
+        </div>
+    </div>
+  )
+}
