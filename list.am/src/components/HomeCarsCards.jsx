@@ -172,22 +172,22 @@ const data = [
     description: "Range Rover is a British luxury SUV brand.",
   },
   {
-    url: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ42fQkqLQP7pH5mEJIVDlZgCYyHRNz3uFCkbZ0_9Wn7A&s",
     title: "Jeep",
     description: "Jeep is an American SUV and off-road vehicle brand.",
   },
   {
-    url: "https://images.unsplash.com/photo-1551830820-330a71b99659?w=600",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzW52Dh6SHwmbC6pOb5Rn0hBgjwJuOVYzYTkmhwV9BtQ&s",
     title: "Tesla",
     description: "Tesla is an American electric vehicle manufacturer.",
   },
   {
-    url: "https://images.unsplash.com/photo-1542362567-b07e54358753?w=600",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKbN3zNZ5oFSgOMHGKvgKoncCcWmA5JivXIEdK9TzOIA&s=10",
     title: "Mazda",
     description: "Mazda is a Japanese automobile manufacturer.",
   },
   {
-    url: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPnBxlRS0UHo0xzhZTnLRO8aXSN8BIduIRcXTmKyetDA&s",
     title: "Kia",
     description: "Kia is a South Korean automobile manufacturer.",
   },
