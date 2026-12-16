@@ -3,6 +3,7 @@ import Header from "./components/header/header";
 import Footer from "./components/footer/footer";
 import Home from "./pages/home.jsx";
 import Information from "./pages/Information.jsx";
+import Favourite from "./pages/favourite.jsx"
 import "./App.css";
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/information" element={<Information />} />
+            <Route path="/favourite" element={<Favourite />} />
           </Routes>
         </main>
 

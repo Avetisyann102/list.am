@@ -208,13 +208,13 @@ export default function HomeCarsCards() {
     <div className="p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
       <h1 className="text-2xl font-bold col-span-full">Վազքով մեքենաներ</h1>  
       {data.map((el, i) => (
-        <HomeCars
-          url={el.url}
-          title={el.title}
-          description={el.description}
-          key={i}
-        />
-      ))}
+      <HomeCars
+        key={i}
+        url={el.url}
+        title={el.title}
+        description={el.description}
+      />
+    ))}
     </div>
   );
 }
