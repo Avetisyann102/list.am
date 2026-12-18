@@ -21,6 +21,12 @@ export default function HetadardzKap() {
           օգնում են մեզ բարելավել այն:
         </p>
 
+        <p className="text-base leading-7 mb-6">
+          Խնդրում ենք նկարագրել Ձեր հարցը հնարավորինս մանրամասն:
+          Եթե Ձեր հարցը կապված է արդեն գոյություն ունեցող
+          հայտարարության հետ, խնդրում ենք նշել հայտարարության համարը:
+        </p>
+
         
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
