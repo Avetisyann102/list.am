@@ -4,6 +4,7 @@ import BiznesPages from "../components/BiznesPages";
 import HomeCarsCards from "../components/HomeCarsCards";
 import HomeHousesCards from "../components/HomeHousesCards";
 import HomeGipsCards from "../components/HomeGipsCards";
+import HomeBernatarCards from "../components/HomeBernatarCards";
 
 export default function Home() {
   return (
@@ -21,7 +22,9 @@ export default function Home() {
 
       <HomeCarsCards />
       <HomeHousesCards />
+      <HomeBernatarCards />
       <HomeGipsCards />
+      
     </div>
   );
 }
