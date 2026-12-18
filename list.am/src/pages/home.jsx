@@ -2,6 +2,7 @@ import React from "react";
 import Category from "../components/Category";
 import BiznesPages from "../components/BiznesPages";
 import HomeCarsCards from "../components/HomeCarsCards";
+import HomeHousesCards from "../components/HomeHousesCards";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       </div>
 
       <HomeCarsCards />
+      <HomeHousesCards />
     </div>
   );
 }
