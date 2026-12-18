@@ -11,6 +11,10 @@ export default function HetadardzKap() {
           Գլխավոր　›　Տեղեկանք　›　Հետադարձ կապ
         </p>
 
+        <h1 className="text-3xl font-bold mb-6">
+          Հետադարձ կապ
+        </h1>
+
         
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
