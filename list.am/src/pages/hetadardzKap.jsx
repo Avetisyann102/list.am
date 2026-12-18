@@ -27,6 +27,10 @@ export default function HetadardzKap() {
           հայտարարության հետ, խնդրում ենք նշել հայտարարության համարը:
         </p>
 
+        <h2 className="text-xl font-bold mb-3">
+          Օգտակար տեղեկատվություն
+        </h2>
+
         
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
