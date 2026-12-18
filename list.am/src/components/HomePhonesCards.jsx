@@ -4,43 +4,43 @@ import HomePhones from './HomePhones'
 let data = [
     {
         url: "https://img.list.am/f/629/102466629.webp",
-        title: "Apple iPhone 18 Pro Max, 512 GB, արծաթագույն",
-        description: "660,000֏"
+        title: "660,000֏",
+        description: "Apple iPhone 18 Pro Max, 512 GB, արծաթագույն"
     },
     {
         url: "https://img.list.am/f/793/104992793.webp",
-        title: "Samsung Galaxy S25 Ultra, 256 GB, մոխրագույն",
-        description: "289,000֏"
+        title: "289,000֏",
+        description: "Samsung Galaxy S25 Ultra, 256 GB, մոխրագույն"
     },
     {
         url: "https://img.list.am/f/224/102465224.webp",
-        title: "Apple iPhone 18 Pro Max, 256 GB, կապույտ",
-        description: "579,000֏" 
+        title: "579,000֏",
+        description: "Apple iPhone 18 Pro Max, 256 GB, կապույտ" 
     },
     {
         url: "https://img.list.am/f/430/102466430.webp",
-        title: "Apple iPhone 18 Pro Max, 512 GB, բորդո",
-        description: "660,000֏"
+        title: "660,000֏",
+        description: "Apple iPhone 18 Pro Max, 512 GB, բորդո"
     },
     {
         url: "https://img.list.am/f/949/94191949.webp",
-        title: "Apple iPhone 15 Pro Max, 256 GB, մոխրագույն",
-        description: "399,000֏"
+        title: "399,000֏",
+        description: "Apple iPhone 15 Pro Max, 256 GB, մոխրագույն"
     },
     {
         url: "https://img.list.am/f/200/102466200.webp",
-        title: "Apple iPhone 18 Pro Max, 512 GB, կապույտ",
-        description: "629,000֏"
+        title: "629,000֏",
+        description: "Apple iPhone 18 Pro Max, 512 GB, կապույտ"
     },
     {
         url: "https://img.list.am/f/421/104905421.webp",
-        title: "Apple iPhone 15 Pro Max, 512 GB, կապույտ",
-        description: "220,000֏"
+        title: "220,000֏",
+        description: "Apple iPhone 15 Pro Max, 512 GB, կապույտ"
     },
     {
         url: "https://img.list.am/f/532/102465532.webp",
-        title: "Apple iPhone 18 Pro, 512 GB, սև",
-        description: "579,900֏"
+        title: "579,900֏",
+        description: "Apple iPhone 18 Pro, 512 GB, սև"
     }
     
     
