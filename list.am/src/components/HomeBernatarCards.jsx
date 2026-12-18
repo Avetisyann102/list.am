@@ -11,6 +11,11 @@ let data = [
         url: "https://img.list.am/f/006/104949006.webp",
         title: "Բեռների փոխադրում, բեռնափոխադրում",
         description: "5,000 ֏ ժամում"
+    },
+    {
+        url: "https://img.list.am/f/810/105013810.webp",
+        title: "BOBCAT մինի բեռնիչի վարձույթ Բեռնիչի ծառայություններ",
+        description: "100,000 ֏ ծառայության համար" 
     }
     
     
