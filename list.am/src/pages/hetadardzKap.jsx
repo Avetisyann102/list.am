@@ -38,6 +38,10 @@ export default function HetadardzKap() {
         </div>
         <div className="bg-gray-100 rounded-xl p-5">
 
+          <div className="flex items-center gap-5 mb-5">
+            
+          </div>
+
           
 
         </div>
