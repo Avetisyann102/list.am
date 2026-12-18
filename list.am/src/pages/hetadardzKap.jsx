@@ -15,6 +15,12 @@ export default function HetadardzKap() {
           Հետադարձ կապ
         </h1>
 
+        <p className="text-base leading-7 mb-5">
+          Ունե՞ք դիտողություններ՝ գրեք մեզ: Մենք գնահատում ենք
+          հետադարձ կապը: Սա Ձեր կարծիքն է, և Ձեր առաջարկներն
+          օգնում են մեզ բարելավել այն:
+        </p>
+
         
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
