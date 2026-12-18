@@ -7,6 +7,11 @@ let data = [
         title: "Apple iPhone 18 Pro Max, 512 GB, արծաթագույն",
         description: "660,000֏"
     },
+    {
+        url: "https://img.list.am/f/793/104992793.webp",
+        title: "Samsung Galaxy S25 Ultra, 256 GB, մոխրագույն",
+        description: "289,000֏"
+    }
     
     
 
