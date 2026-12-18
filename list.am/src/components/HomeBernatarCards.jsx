@@ -26,6 +26,11 @@ let data = [
         url: "https://img.list.am/f/073/100370073.webp",
         title: "Բեռնափոխադրումներ ամբողջ Հայաստանում",
         description: "300 ֏ կմ-ի համար"
+    },
+    {
+        url: "https://img.list.am/f/637/101407637.webp",
+        title: "Բեռնափոխադրում նաև կենտրոնում",
+        description: "300 ֏ կմ-ի համար"
     }
     
     
