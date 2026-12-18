@@ -31,7 +31,10 @@ export default function HetadardzKap() {
           Օգտակար տեղեկատվություն
         </h2>
 
-        
+        <div className="flex flex-col gap-2 mb-8 text-blue-600 underline">
+          
+
+        </div>
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
 
