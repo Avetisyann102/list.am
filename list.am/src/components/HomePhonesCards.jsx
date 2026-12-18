@@ -32,6 +32,11 @@ let data = [
         title: "Apple iPhone 18 Pro Max, 512 GB, կապույտ",
         description: "629,000֏"
     },
+    {
+        url: "https://img.list.am/f/421/104905421.webp",
+        title: "Apple iPhone 15 Pro Max, 512 GB, կապույտ",
+        description: "220,000֏"
+    },
     
     
     
