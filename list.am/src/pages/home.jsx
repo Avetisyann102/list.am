@@ -3,6 +3,7 @@ import Category from "../components/Category";
 import BiznesPages from "../components/BiznesPages";
 import HomeCarsCards from "../components/HomeCarsCards";
 import HomeHousesCards from "../components/HomeHousesCards";
+import HomeGipsCards from "../components/HomeGipsCards";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
 
       <HomeCarsCards />
       <HomeHousesCards />
+      <HomeGipsCards />
     </div>
   );
 }
