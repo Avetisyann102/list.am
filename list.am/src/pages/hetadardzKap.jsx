@@ -55,8 +55,15 @@ export default function HetadardzKap() {
           </div>
 
           <div className="flex items-start gap-5 mb-5">
-            
+            <label className="w-1/2">Անվտանգության կոդ</label>
+            <textarea
+              className="w-1/2 border rounded-md p-3 outline-none h-32 resize-none"
+            />
           </div>
+
+          <button className="bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700">
+            Ուղարկել
+          </button>
 
         </div>
       </div>
