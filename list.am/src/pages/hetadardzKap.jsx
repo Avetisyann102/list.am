@@ -39,7 +39,11 @@ export default function HetadardzKap() {
         <div className="bg-gray-100 rounded-xl p-5">
 
           <div className="flex items-center gap-5 mb-5">
-            
+            <label className="w-1/2">Ձեր էլ.փոստի հասցեն</label>
+            <input
+              type="email"
+              className="w-1/2 border rounded-md p-3 outline-none"
+            />
           </div>
 
           
