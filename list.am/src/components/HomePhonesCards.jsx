@@ -17,6 +17,18 @@ let data = [
         title: "Apple iPhone 18 Pro Max, 256 GB, կապույտ",
         description: "579,000֏" 
     },
+    {
+        url: "https://img.list.am/f/430/102466430.webp",
+        title: "Apple iPhone 18 Pro Max, 512 GB, բորդո",
+        description: "660,000֏"
+    },
+    {
+        url: "https://img.list.am/f/949/94191949.webp",
+        title: "Apple iPhone 15 Pro Max, 256 GB, մոխրագույն",
+        description: "399,000֏"
+    },
+    
+    
     
 
 ]
