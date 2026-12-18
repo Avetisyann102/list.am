@@ -47,7 +47,11 @@ export default function HetadardzKap() {
           </div>
 
           <div className="flex items-center gap-5 mb-5">
-            
+            <label className="w-1/2">Ձեր հաղորդագրությունը</label>
+            <input
+              type="text"
+              className="w-1/2 border rounded-md p-3 outline-none"
+            />
           </div>
 
           
