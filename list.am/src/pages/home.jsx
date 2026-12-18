@@ -5,6 +5,8 @@ import HomeCarsCards from "../components/HomeCarsCards";
 import HomeHousesCards from "../components/HomeHousesCards";
 import HomeGipsCards from "../components/HomeGipsCards";
 import HomeBernatarCards from "../components/HomeBernatarCards";
+import HomePhonesCards from "../components/HomePhonesCards";
+import HomePhones from "../components/HomePhones";
 
 export default function Home() {
   return (
@@ -24,6 +26,7 @@ export default function Home() {
       <HomeHousesCards />
       <HomeBernatarCards />
       <HomeGipsCards />
+      <HomePhones/>
       
     </div>
   );
