@@ -54,7 +54,9 @@ export default function HetadardzKap() {
             />
           </div>
 
-          
+          <div className="flex items-start gap-5 mb-5">
+            
+          </div>
 
         </div>
       </div>
