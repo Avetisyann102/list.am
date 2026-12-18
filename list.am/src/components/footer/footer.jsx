@@ -15,9 +15,9 @@ export default function Footer() {
             Տեղեկանք
           </Link>
 
-          <a className="text-black hover:text-blue-500" href="#">
-            Հետադարձ կապ
-          </a>
+          <Link className="text-black hover:text-blue-500" to="/hetadardzKap">
+               Հետադարձ կապ
+            </Link>
 
           <a className="text-black hover:text-blue-500" href="#">
             Օգտագործման համաձայնագիր

@@ -84,7 +84,7 @@ export default function Information() {
             ը օգտատերերի անվտանգության 
             համար</p>
         <p className="text-black hover:text-blue-500">Ինքնության նույնականացում</p>
-        <h1 className="text-2xl font-bold mb-4 text-black hover:text-blue-500">Հետադարձ կապ</h1>
+        <a href="/hetadardzKap"><h1 className="text-2xl font-bold mb-4 text-black hover:text-blue-500">Հետադարձ կապ</h1></a>
     </div>
         
             

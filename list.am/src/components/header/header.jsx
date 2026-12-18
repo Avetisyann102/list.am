@@ -27,7 +27,9 @@ export default function Header() {
             Տեղեկանք
           </Link>
 
-          <a className="text-white hover:underline" href="#">Հետադարձ կապ</a>
+          <Link className="text-white hover:underline" to="/hetadardzKap">
+            Հետադարձ կապ
+          </Link>
         </div>
       </div>
 
