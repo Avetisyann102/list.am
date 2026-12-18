@@ -32,9 +32,11 @@ export default function HetadardzKap() {
         </h2>
 
         <div className="flex flex-col gap-2 mb-8 text-blue-600 underline">
-          
-
+          <a href="#">Հաճախակի տրվող հարցեր</a>
+          <a href="#">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</a>
+          <a href="#">Ինչպե՞ս տեղեկացնել խախտման մասին</a>
         </div>
+        
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
 
