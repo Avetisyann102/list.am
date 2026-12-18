@@ -36,7 +36,11 @@ export default function HetadardzKap() {
           <a href="#">Ինչո՞ւ են հեռացվում և արգելափակվում հայտարարությունները</a>
           <a href="#">Ինչպե՞ս տեղեկացնել խախտման մասին</a>
         </div>
-        
+        <div className="bg-gray-100 rounded-xl p-5">
+
+          
+
+        </div>
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
 
