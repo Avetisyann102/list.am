@@ -6,7 +6,12 @@ export default function HomeHouses({ url, title, description }) {
       <h1 className="font-bold text-lg">{title}</h1>
       <div className="flex gap-4">
       <p className="text-sm text-gray-600">{description}</p>
-      <a href=""  ><CiHeart className="text-[22px] hover:text-red-500 cursor-pointer"/></a>
+      <CiHeart
+        className="text-[50px] cursor-pointer"
+        onClick={(e) => {
+        e.currentTarget.classList.toggle("text-red-500");
+      }}
+    />
       </div>
     </div>
   );
