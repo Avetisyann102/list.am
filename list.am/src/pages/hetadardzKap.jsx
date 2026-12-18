@@ -73,7 +73,9 @@ export default function HetadardzKap() {
           Տեղեկանք
         </h2></a>
 
-        
+        <p className="text-lg font-bold text-black mb-5">
+          Հետադարձ կապ
+        </p>
 
       </div>
 
