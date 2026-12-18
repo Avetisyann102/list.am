@@ -8,7 +8,7 @@ export default function HetadardzKap() {
       <div className="w-full md:w-[70%] pr-10">
 
         <p className="text-sm text-gray-500 mb-5">
-          Գլխավոր　›　Տեղեկանք　›　Հետադարձ կապ
+          <a className='hover:text-blue-500' href='/'>Գլխավոր</a>　›　<a className='hover:text-blue-500' href='/information'>Տեղեկանք</a>　›　Հետադարձ կապ
         </p>
 
         <h1 className="text-3xl font-bold mb-6">
