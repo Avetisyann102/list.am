@@ -27,7 +27,9 @@ export default function haytararutyunneriHraparakmanKanonner() {
           Հաճախակի տրվող հարցեր
         </h2></a>
 
-        
+        <p className="text-lg font-bold text-black mb-5">
+          Հայտարարությունների հրապարակման կանոններ
+        </p>
       </div>
 
     </div>
