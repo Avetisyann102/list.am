@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import HomeCars from "../components/HomeCars";
 import HomeHouses from "../components/HomeHouses";
 import HomeBernatar from "../components/HomeBernatr";
+import HomeGips from "../components/HomeGips";
 
 export default function Favourite() {
   const [favourites, setFavourites] = useState([]);
@@ -12,7 +13,6 @@ export default function Favourite() {
       const saved = JSON.parse(
         localStorage.getItem("favourites") || "[]"
       );
-
       setFavourites(saved);
     }
 
@@ -20,15 +20,12 @@ export default function Favourite() {
 
     window.addEventListener("favouritesUpdated", loadFavourites);
 
-    return () => {
+    return () =>
       window.removeEventListener("favouritesUpdated", loadFavourites);
-    };
   }, []);
 
   function removeFavourite(url) {
-    const updated = favourites.filter(
-      (item) => item.url !== url
-    );
+    const updated = favourites.filter((item) => item.url !== url);
 
     setFavourites(updated);
     localStorage.setItem("favourites", JSON.stringify(updated));
@@ -44,11 +41,24 @@ export default function Favourite() {
         </p>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {favourites.map((item) => {
+          {favourites.map((item, index) => {
             if (item.type === "bernatar") {
               return (
                 <HomeBernatar
-                  key={item.url}
+                  key={index}
+                  url={item.url}
+                  title={item.title}
+                  description={item.description}
+                  isFavourite={true}
+                  onToggleFavourite={() => removeFavourite(item.url)}
+                />
+              );
+            }
+
+            if (item.type === "gips") {
+              return (
+                <HomeGips
+                  key={index}
                   url={item.url}
                   title={item.title}
                   description={item.description}
@@ -61,7 +71,7 @@ export default function Favourite() {
             if (item.description.includes("բնակարան")) {
               return (
                 <HomeHouses
-                  key={item.url}
+                  key={index}
                   url={item.url}
                   title={item.title}
                   description={item.description}
@@ -73,7 +83,7 @@ export default function Favourite() {
 
             return (
               <HomeCars
-                key={item.url}
+                key={index}
                 url={item.url}
                 title={item.title}
                 description={item.description}
