@@ -1,6 +1,7 @@
 
 import React from 'react'
 import { Link } from "react-router-dom";
+import { FaBasketShopping } from "react-icons/fa6";
 
 export default function Header() {
   return (
@@ -17,9 +18,7 @@ export default function Header() {
             </span>
           </a>
 
-          <Link className="text-white hover:underline" to="/favourite">
-            Favourite cards
-          </Link>
+          
         </div>
 
         <div className="flex gap-10">
@@ -47,10 +46,13 @@ export default function Header() {
           />
         </Link>
 
-        <div>
+        <div className='flex'>
+          <div className='flex gap-4'>
+          <a href="favourite.jsx"><FaBasketShopping className='text-[50px] cursor-pointer ' /></a>
           <a href="#" className="text-blue-500 border border-blue-500 hover:bg-blue-50 px-4 py-2 rounded">
             Մուտք
           </a>
+          </div>
           <a href="#" className="text-white border border-blue-500 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded ml-2">
             Տեղադրել հայտարարություն
           </a>
@@ -66,7 +68,7 @@ export default function Header() {
           <input
             type="text"
             placeholder="Որոնել"
-            className="border border-gray-100 bg-gray-200 hover:border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded px-4 py-2 w-full h-[50px]"
+            className="border border-gray-100 bg-gray-200 hover:border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded px-4 py-2 w-full h-12,5"
           />
         </div>
       </div>
