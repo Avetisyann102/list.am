@@ -23,6 +23,11 @@ export default function haytararutyunneriHraparakmanKanonner() {
           Մեր մասին
         </h2></a>
         
+        <a href='/haytararutyunneriHraparakmanKanonner.jsx'><h2  className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+          Հաճախակի տրվող հարցեր
+        </h2></a>
+
+        
       </div>
 
     </div>
