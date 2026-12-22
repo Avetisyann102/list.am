@@ -19,7 +19,7 @@ export default function Footer() {
                Հետադարձ կապ
             </Link>
 
-          <a className="text-black hover:text-blue-500" href="#">
+          <a className="text-black hover:text-blue-500" href="/ogtagorcmanPaymanner.jsx">
             Օգտագործման համաձայնագիր
           </a>
         </div>
