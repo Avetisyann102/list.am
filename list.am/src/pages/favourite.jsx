@@ -4,6 +4,7 @@ import HomeCars from "../components/HomeCars";
 import HomeHouses from "../components/HomeHouses";
 import HomeBernatar from "../components/HomeBernatr";
 import HomeGips from "../components/HomeGips";
+import HomePhones from "../components/HomePhones";
 
 export default function Favourite() {
   const [favourites, setFavourites] = useState([]);
@@ -20,12 +21,15 @@ export default function Favourite() {
 
     window.addEventListener("favouritesUpdated", loadFavourites);
 
-    return () =>
+    return () => {
       window.removeEventListener("favouritesUpdated", loadFavourites);
+    };
   }, []);
 
-  function removeFavourite(url) {
-    const updated = favourites.filter((item) => item.url !== url);
+  function removeFavourite(url, type) {
+    const updated = favourites.filter(
+      (item) => !(item.url === url && item.type === type)
+    );
 
     setFavourites(updated);
     localStorage.setItem("favourites", JSON.stringify(updated));
@@ -50,7 +54,9 @@ export default function Favourite() {
                   title={item.title}
                   description={item.description}
                   isFavourite={true}
-                  onToggleFavourite={() => removeFavourite(item.url)}
+                  onToggleFavourite={() =>
+                    removeFavourite(item.url, "bernatar")
+                  }
                 />
               );
             }
@@ -63,7 +69,24 @@ export default function Favourite() {
                   title={item.title}
                   description={item.description}
                   isFavourite={true}
-                  onToggleFavourite={() => removeFavourite(item.url)}
+                  onToggleFavourite={() =>
+                    removeFavourite(item.url, "gips")
+                  }
+                />
+              );
+            }
+
+            if (item.type === "phones") {
+              return (
+                <HomePhones
+                  key={index}
+                  url={item.url}
+                  title={item.title}
+                  description={item.description}
+                  isFavourite={true}
+                  onToggleFavourite={() =>
+                    removeFavourite(item.url, "phones")
+                  }
                 />
               );
             }
@@ -76,7 +99,9 @@ export default function Favourite() {
                   title={item.title}
                   description={item.description}
                   isFavourite={true}
-                  onToggleFavourite={() => removeFavourite(item.url)}
+                  onToggleFavourite={() =>
+                    removeFavourite(item.url, item.type)
+                  }
                 />
               );
             }
@@ -88,7 +113,9 @@ export default function Favourite() {
                 title={item.title}
                 description={item.description}
                 isFavourite={true}
-                onToggleFavourite={() => removeFavourite(item.url)}
+                onToggleFavourite={() =>
+                  removeFavourite(item.url, item.type)
+                }
               />
             );
           })}
