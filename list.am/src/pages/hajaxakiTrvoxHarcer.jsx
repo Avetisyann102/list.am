@@ -7,6 +7,9 @@ export default function MerMasin() {
     <div className="max-w-287,5 mx-auto flex flex-col md:flex-row gap-0 p-5">
 
       <div className="w-full md:w-[70%] pr-10">
+        <p className="text-sm text-gray-500 mb-5">
+          <a className='hover:text-blue-500' href='/'>Գլխավոր</a>　›　<a className='hover:text-blue-500' href='/information'>Տեղեկանք</a>　›　Ընդհանուր տեղեկություններ
+        </p>
         
 
 
