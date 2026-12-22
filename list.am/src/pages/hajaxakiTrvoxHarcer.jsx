@@ -14,6 +14,10 @@ export default function MerMasin() {
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
 
+        <a href='/information'><h2  className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+          Տեղեկանք
+        </h2></a>
+        
         
       </div>
 
