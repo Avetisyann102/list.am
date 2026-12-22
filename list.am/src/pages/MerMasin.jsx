@@ -38,6 +38,10 @@ export default function MerMasin() {
           Տեղեկանք
         </h2></a>
 
+        <p className="text-lg font-bold text-black mb-5">
+          Մեր մասին
+        </p>
+
         
       </div>
 
