@@ -35,6 +35,9 @@ export default function Favourite() {
 
   return (
     <div className="p-5">
+      <h1 className="text-2xl font-bold mb-6">
+        Իմ ընտրված մեքենաները
+      </h1>
 
       {favourites.length === 0 ? (
         <p className="text-gray-500">
