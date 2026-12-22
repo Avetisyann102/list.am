@@ -50,16 +50,16 @@ export default function HomeGipsCards() {
         Գիպսաստվարաթուղթ և պրոֆիլներ
       </h1>
 
-      {data.map((el) => (
-        <HomeGips
-          key={el.url + el.title}
-          url={el.url}
-          title={el.title}
-          description={el.description}
-          isFavourite={favourites.some((item) => item.url === el.url)}
-          onToggleFavourite={() => toggleFavourite(el)}
-        />
-      ))}
+      {data.map((el, i) => (
+  <HomeGips
+    key={`${el.url}-${el.title}-${i}`}
+    url={el.url}
+    title={el.title}
+    description={el.description}
+    isFavourite={favourites.some((item) => item.url === el.url)}
+    onToggleFavourite={() => toggleFavourite(el)}
+  />
+))}
     </div>
   );
 }

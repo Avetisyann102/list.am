@@ -10,12 +10,12 @@ export default function Information() {
         
     <div className="p-8">
       <h1 className="text-2xl font-bold mb-4">Ընդհանուր տեղեկություններ</h1>
-      <p className="text-black hover:text-blue-500">Մեր մասին</p>
-      <p className="text-black hover:text-blue-500">Հաճախակի տրվող հարցեր</p>
-      <p className="text-black hover:text-blue-500">Հայտարարությունների 
-        հրապարակման կանոններ</p>
-      <p className="text-black hover:text-blue-500">Օգտագործման պայմաններ</p>
-      <p className="text-black hover:text-blue-500">Գաղտնիության քաղաքականություն</p>
+      <a href='/MerMasin.jsx'><p className="text-black hover:text-blue-500">Մեր մասին</p></a>
+      <a href='/hajaxakiTrvoxHarcer.jsx'><p className="text-black hover:text-blue-500">Հաճախակի տրվող հարցեր</p></a>
+      <a href='/haytararutyunneriHraparakmanKanonner.jsx'><p className="text-black hover:text-blue-500">Հայտարարությունների 
+        հրապարակման կանոններ</p></a>
+      <a href='/ogtagorcmanPaymanner'><p className="text-black hover:text-blue-500">Օգտագործման պայմաններ</p></a>
+      <a href='/gaxtniutyanQaxaqakanutyun'><p className="text-black hover:text-blue-500">Գաղտնիության քաղաքականություն</p></a>
       <h1 className="text-2xl font-bold mb-4">Աշխատանք 
         հայտարարությունների հետ</h1>
         <p className="text-black hover:text-blue-500">Ինչպե՞ս պատասխանել հայտարարությանը</p>
