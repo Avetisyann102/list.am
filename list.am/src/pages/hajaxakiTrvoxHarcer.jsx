@@ -18,6 +18,10 @@ export default function MerMasin() {
           Տեղեկանք
         </h2></a>
         
+        <a href='/MerMasin.jsx'><h2  className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+          Մեր մասին
+        </h2></a>
+
         
       </div>
 
