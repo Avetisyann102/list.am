@@ -1,4 +1,4 @@
-
+import { useState } from "react";
 import HomeCars from "./HomeCars";
 
 const data = [
@@ -105,17 +105,43 @@ const data = [
 ];
 
 export default function HomeCarsCards() {
+  const [favourites, setFavourites] = useState(
+    JSON.parse(localStorage.getItem("favourites") || "[]")
+  );
+
+  function toggleFavourite(car) {
+    let updated;
+
+    if (favourites.some((item) => item.title === car.title)) {
+      updated = favourites.filter((item) => item.title !== car.title);
+    } else {
+      updated = [...favourites, car];
+    }
+
+    setFavourites(updated);
+    localStorage.setItem("favourites", JSON.stringify(updated));
+
+    window.dispatchEvent(new Event("favouritesUpdated"));
+  }
+
   return (
     <div className="p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-      <h1 className="text-2xl font-bold col-span-full">Վազքով մեքենաներ</h1>  
-      {data.map((el, i) => (
-      <HomeCars
-        key={i}
-        url={el.url}
-        title={el.title}
-        description={el.description}
-      />
-    ))}
+      <h1 className="text-2xl font-bold col-span-full">
+        Վազքով մեքենաներ
+      </h1>
+
+      {data.map((el) => (
+        <HomeCars
+          key={el.title}
+          url={el.url}
+          title={el.title}
+          description={el.description}
+          isFavourite={favourites.some(
+            (item) => item.title === el.title
+          )}
+          onToggleFavourite={() => toggleFavourite(el)}
+        />
+      ))}
     </div>
   );
 }

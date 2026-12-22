@@ -17,7 +17,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/information" element={<Information />} />
-            <Route path="/favourite" element={<Favourite />} />
+            <Route path="//favourite.jsx" element={<Favourite />} />
             <Route path="/hetadardzKap" element={<HetadardzKap/>}/>
           </Routes>
         </main>
