@@ -34,7 +34,9 @@ export default function MerMasin() {
           Օգտագործման պայմաններ
         </h2></a>
 
-        
+        <a href='/gaxtniutyanQaxaqakanutyun.jsx'><h2  className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+          Գաղտնիության քաղաքականություն
+        </h2></a>
       </div>
 
     </div>
