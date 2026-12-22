@@ -5,7 +5,8 @@ const data = [
   {
     url: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600",
     title: "BMW",
-    description: "BMW is a German luxury vehicle and motorcycle manufacturer founded in 1916.",
+    description:
+      "BMW is a German luxury vehicle and motorcycle manufacturer founded in 1916.",
   },
   {
     url: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600",
@@ -15,7 +16,8 @@ const data = [
   {
     url: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600",
     title: "Audi",
-    description: "Audi is a German automobile manufacturer known for luxury vehicles.",
+    description:
+      "Audi is a German automobile manufacturer known for luxury vehicles.",
   },
   {
     url: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600",
@@ -101,12 +103,12 @@ const data = [
     url: "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?w=600",
     title: "Volvo",
     description: "Volvo is a Swedish automobile brand.",
-  }
+  },
 ];
 
 export default function HomeCarsCards() {
   const [favourites, setFavourites] = useState(
-    JSON.parse(localStorage.getItem("favourites") || "[]")
+    JSON.parse(localStorage.getItem("favourites") || "[]"),
   );
 
   function toggleFavourite(car) {
@@ -126,9 +128,7 @@ export default function HomeCarsCards() {
 
   return (
     <div className="p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-      <h1 className="text-2xl font-bold col-span-full">
-        Վազքով մեքենաներ
-      </h1>
+      <h1 className="text-2xl font-bold col-span-full">Վազքով մեքենաներ</h1>
 
       {data.map((el) => (
         <HomeCars
@@ -136,9 +136,7 @@ export default function HomeCarsCards() {
           url={el.url}
           title={el.title}
           description={el.description}
-          isFavourite={favourites.some(
-            (item) => item.title === el.title
-          )}
+          isFavourite={favourites.some((item) => item.title === el.title)}
           onToggleFavourite={() => toggleFavourite(el)}
         />
       ))}

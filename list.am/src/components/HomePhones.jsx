@@ -11,13 +11,13 @@ export default function HomePhones({
       <img src={url} alt={title} className="w-full h-40 object-contain" />
       <h1 className="font-bold text-lg">{title}</h1>
       <div className="flex gap-4">
-      <p className="text-sm text-gray-600">{description}</p>
-      <CiHeart
-  className={`text-[50px] cursor-pointer ${
-    isFavourite ? "text-red-500" : "text-black"
-  }`}
-  onClick={onToggleFavourite}
-/>
+        <p className="text-sm text-gray-600">{description}</p>
+        <CiHeart
+          className={`text-[50px] cursor-pointer ${
+            isFavourite ? "text-red-500" : "text-black"
+          }`}
+          onClick={onToggleFavourite}
+        />
       </div>
     </div>
   );

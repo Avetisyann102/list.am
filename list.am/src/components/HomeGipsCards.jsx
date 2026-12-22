@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import HomeGips from "./HomeGips";
 
@@ -6,28 +5,31 @@ const data = [
   {
     url: "https://img.list.am/r/642/104920642.webp",
     title: "2,950֏",
-    description: "Բարձրորակ գիպսաստվարաթղթե սալ K + 9,5մմ ՋՐԱԿԱՅՈՒՆ"
+    description: "Բարձրորակ գիպսաստվարաթղթե սալ K + 9,5մմ ՋՐԱԿԱՅՈՒՆ",
   },
   {
     url: "https://img.list.am/r/406/104839406.webp",
     title: "2,800֏",
-    description: "Բարձրորակ գիպսաստվարաթղթե սալ K + 12,5մմ (гипсакартон, գիպսակարտон, գիպսակարդон)"
+    description:
+      "Բարձրորակ գիպսաստվարաթղթե սալ K + 12,5մմ (гипсакартон, գիպսակարտон, գիպսակարդон)",
   },
   {
     url: "https://img.list.am/r/406/104839406.webp",
     title: "2,800֏",
-    description: "Բարձրորակ գիպսաստվարաթղթե սալ K + 12,5մմ (гипсакартон, գիպսակարտон, գիպսակարդон)"
+    description:
+      "Բարձրորակ գիպսաստվարաթղթե սալ K + 12,5մմ (гипсакартон, գիպսակարտон, գիպսակարդон)",
   },
   {
     url: "https://img.list.am/f/962/104525962.webp",
     title: "3,500֏",
-    description: "Բարձրորակ գիպսաստվարաթղթե սալ K + 12,5մմ ՋՐԱԿԱՅՈՒՆ (гипсакартон, գիպսակարտոն, գիպсակարդон)"
-  }
+    description:
+      "Բարձրորակ գիպսաստվարաթղթե սալ K + 12,5մմ ՋՐԱԿԱՅՈՒՆ (гипсакартон, գիպսակարտոն, գիպсակարդон)",
+  },
 ];
 
 export default function HomeGipsCards() {
   const [favourites, setFavourites] = useState(
-    JSON.parse(localStorage.getItem("favourites") || "[]")
+    JSON.parse(localStorage.getItem("favourites") || "[]"),
   );
 
   function toggleFavourite(item) {
@@ -51,15 +53,15 @@ export default function HomeGipsCards() {
       </h1>
 
       {data.map((el, i) => (
-  <HomeGips
-    key={`${el.url}-${el.title}-${i}`}
-    url={el.url}
-    title={el.title}
-    description={el.description}
-    isFavourite={favourites.some((item) => item.url === el.url)}
-    onToggleFavourite={() => toggleFavourite(el)}
-  />
-))}
+        <HomeGips
+          key={`${el.url}-${el.title}-${i}`}
+          url={el.url}
+          title={el.title}
+          description={el.description}
+          isFavourite={favourites.some((item) => item.url === el.url)}
+          onToggleFavourite={() => toggleFavourite(el)}
+        />
+      ))}
     </div>
   );
 }

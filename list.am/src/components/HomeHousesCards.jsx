@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import HomeHouses from "./HomeHouses";
 
@@ -47,7 +46,7 @@ const data = [
 
 export default function HomeHousesCards() {
   const [favourites, setFavourites] = useState(
-    JSON.parse(localStorage.getItem("favourites") || "[]")
+    JSON.parse(localStorage.getItem("favourites") || "[]"),
   );
 
   function toggleFavourite(house) {
@@ -67,9 +66,7 @@ export default function HomeHousesCards() {
 
   return (
     <div className="p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-      <h1 className="text-2xl font-bold col-span-full">
-        Բնակարանների վաճառք
-      </h1>
+      <h1 className="text-2xl font-bold col-span-full">Բնակարանների վաճառք</h1>
 
       {data.map((el) => (
         <HomeHouses
@@ -77,9 +74,7 @@ export default function HomeHousesCards() {
           url={el.url}
           title={el.title}
           description={el.description}
-          isFavourite={favourites.some(
-            (item) => item.title === el.title
-          )}
+          isFavourite={favourites.some((item) => item.title === el.title)}
           onToggleFavourite={() => toggleFavourite(el)}
         />
       ))}

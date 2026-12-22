@@ -25,8 +25,7 @@ export default function Home() {
       <HomeHousesCards />
       <HomeBernatarCards />
       <HomeGipsCards />
-      <HomePhonesCards/>
-      
+      <HomePhonesCards />
     </div>
   );
 }

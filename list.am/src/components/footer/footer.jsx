@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
@@ -8,22 +8,22 @@ export default function Footer() {
         <p className="text-black">© 2005-2026 List.am</p>
 
         <div className="flex flex-wrap justify-center gap-6">
-          <Link
-            className="text-black hover:text-blue-500"
-            to="/information"
-          >
+          <Link className="text-black hover:text-blue-500" to="/information">
             Տեղեկանք
           </Link>
 
           <Link className="text-black hover:text-blue-500" to="/hetadardzKap">
-               Հետադարձ կապ
-            </Link>
+            Հետադարձ կապ
+          </Link>
 
-          <a className="text-black hover:text-blue-500" href="/ogtagorcmanPaymanner.jsx">
+          <a
+            className="text-black hover:text-blue-500"
+            href="/ogtagorcmanPaymanner.jsx"
+          >
             Օգտագործման համաձայնագիր
           </a>
         </div>
       </div>
     </footer>
-  )
+  );
 }

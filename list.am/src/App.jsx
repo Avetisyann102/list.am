@@ -3,13 +3,13 @@ import Header from "./components/header/header";
 import Footer from "./components/footer/footer";
 import Home from "./pages/home.jsx";
 import Information from "./pages/Information.jsx";
-import Favourite from "./pages/favourite.jsx"
+import Favourite from "./pages/favourite.jsx";
 import HetadardzKap from "./pages/hetadardzKap.jsx";
-import MerMasin from "./pages/MerMasin.jsx"
-import HajaxakiTrvoxHarcer from "./pages/hajaxakiTrvoxHarcer.jsx"
-import HaytarautyunneriHraparakmanKanonner from "./pages/haytararutyunneriHraparakmanKanonner.jsx"
-import OgtagorcmanPaymanner from "./pages/ogtagorcmanPaymanner.jsx"
-import GaxtniutyanQaxaqakanutyun from "./pages/gaxtniutyanQaxaqakanutyun.jsx"
+import MerMasin from "./pages/MerMasin.jsx";
+import HajaxakiTrvoxHarcer from "./pages/hajaxakiTrvoxHarcer.jsx";
+import HaytarautyunneriHraparakmanKanonner from "./pages/haytararutyunneriHraparakmanKanonner.jsx";
+import OgtagorcmanPaymanner from "./pages/ogtagorcmanPaymanner.jsx";
+import GaxtniutyanQaxaqakanutyun from "./pages/gaxtniutyanQaxaqakanutyun.jsx";
 import "./App.css";
 
 function App() {
@@ -23,12 +23,24 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/information" element={<Information />} />
             <Route path="/favourite.jsx" element={<Favourite />} />
-            <Route path="/hetadardzKap" element={<HetadardzKap/>}/>
+            <Route path="/hetadardzKap" element={<HetadardzKap />} />
             <Route path="/MerMasin.jsx" element={<MerMasin />} />
-            <Route path="/hajaxakiTrvoxHarcer.jsx" element={<HajaxakiTrvoxHarcer/>}/>
-            <Route path="/haytararutyunneriHraparakmanKanonner.jsx" element={<HaytarautyunneriHraparakmanKanonner/>}/>
-            <Route path="/ogtagorcmanPaymanner.jsx" element={<OgtagorcmanPaymanner />} />
-            <Route path="/gaxtniutyanQaxaqakanutyun.jsx" element={<GaxtniutyanQaxaqakanutyun/>}/>
+            <Route
+              path="/hajaxakiTrvoxHarcer.jsx"
+              element={<HajaxakiTrvoxHarcer />}
+            />
+            <Route
+              path="/haytararutyunneriHraparakmanKanonner.jsx"
+              element={<HaytarautyunneriHraparakmanKanonner />}
+            />
+            <Route
+              path="/ogtagorcmanPaymanner.jsx"
+              element={<OgtagorcmanPaymanner />}
+            />
+            <Route
+              path="/gaxtniutyanQaxaqakanutyun.jsx"
+              element={<GaxtniutyanQaxaqakanutyun />}
+            />
           </Routes>
         </main>
 

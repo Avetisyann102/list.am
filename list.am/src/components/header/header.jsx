@@ -1,5 +1,4 @@
-
-import React from 'react'
+import React from "react";
 import { Link } from "react-router-dom";
 import { FaBasketShopping } from "react-icons/fa6";
 
@@ -8,17 +7,21 @@ export default function Header() {
     <header className="flex items-center flex-col px-4">
       <div className="w-full h-16 bg-black text-white flex items-center justify-between px-4 gap-10">
         <div className="flex gap-10">
-          <a className="text-white hover:underline" href="#">Ստեղծել Ձեր խանութը</a>
-          <a className="text-white hover:underline" href="#">Նույնականացում</a>
-          <a className="text-white hover:underline" href="#">List Առաքում</a>
+          <a className="text-white hover:underline" href="#">
+            Ստեղծել Ձեր խանութը
+          </a>
+          <a className="text-white hover:underline" href="#">
+            Նույնականացում
+          </a>
+          <a className="text-white hover:underline" href="#">
+            List Առաքում
+          </a>
           <a className="text-white hover:underline" href="#">
             List Գովազդ
             <span className="bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
               Նոր
             </span>
           </a>
-
-          
         </div>
 
         <div className="flex gap-10">
@@ -46,14 +49,22 @@ export default function Header() {
           />
         </Link>
 
-        <div className='flex'>
-          <div className='flex gap-4'>
-          <a href="favourite.jsx"><FaBasketShopping className='text-[50px] cursor-pointer ' /></a>
-          <a href="#" className="text-blue-500 border border-blue-500 hover:bg-blue-50 px-4 py-2 rounded">
-            Մուտք
-          </a>
+        <div className="flex">
+          <div className="flex gap-4">
+            <a href="favourite.jsx">
+              <FaBasketShopping className="text-[50px] cursor-pointer " />
+            </a>
+            <a
+              href="#"
+              className="text-blue-500 border border-blue-500 hover:bg-blue-50 px-4 py-2 rounded"
+            >
+              Մուտք
+            </a>
           </div>
-          <a href="#" className="text-white border border-blue-500 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded ml-2">
+          <a
+            href="#"
+            className="text-white border border-blue-500 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded ml-2"
+          >
             Տեղադրել հայտարարություն
           </a>
         </div>
@@ -61,7 +72,10 @@ export default function Header() {
 
       <div className="w-full h-16 bg-white flex items-center justify-between px-4 gap-10">
         <div className="flex gap-10 w-full">
-          <a href="#" className="text-blue-500 border border-blue-50 bg-blue-50 px-4 py-3 rounded">
+          <a
+            href="#"
+            className="text-blue-500 border border-blue-50 bg-blue-50 px-4 py-3 rounded"
+          >
             Բաժիններ
           </a>
 
@@ -73,5 +87,5 @@ export default function Header() {
         </div>
       </div>
     </header>
-  )
+  );
 }
