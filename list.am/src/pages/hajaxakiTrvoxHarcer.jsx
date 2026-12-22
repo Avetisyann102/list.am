@@ -10,10 +10,13 @@ export default function MerMasin() {
         <p className="text-sm text-gray-500 mb-5">
           <a className='hover:text-blue-500' href='/'>Գլխավոր</a>　›　<a className='hover:text-blue-500' href='/information'>Տեղեկանք</a>　›　Ընդհանուր տեղեկություններ
         </p>
+        <h1 className="text-3xl font-bold mb-6">
+          Հաճախակի տրվող հարցեր
+        </h1>  
+        <h1 className='text-2xl mb-3'>Որքա՞ն ժամանակ իմ հայտարարությունը կպահպանվի կայքում</h1>
+        <p className='text-base leading-7 mb-5'>Հայտարարությունները պահպանվում են տեղադրելու պահից 60 և ավելի օր` կախված բաժնի տեսակից, եթե այն չհեռացվի Ձեր կողմից:</p>
         
-
-
-
+        
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
 
