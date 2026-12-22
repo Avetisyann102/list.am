@@ -1,5 +1,8 @@
+
 import { useState, useEffect } from "react";
 import HomeCars from "../components/HomeCars";
+import HomeHouses from "../components/HomeHouses";
+import HomeBernatar from "../components/HomeBernatr";
 
 export default function Favourite() {
   const [favourites, setFavourites] = useState([]);
@@ -22,9 +25,9 @@ export default function Favourite() {
     };
   }, []);
 
-  function removeFavourite(title) {
+  function removeFavourite(url) {
     const updated = favourites.filter(
-      (item) => item.title !== title
+      (item) => item.url !== url
     );
 
     setFavourites(updated);
@@ -35,23 +38,50 @@ export default function Favourite() {
 
   return (
     <div className="p-5">
-
       {favourites.length === 0 ? (
         <p className="text-gray-500">
-          Դեռ ընտրված մեքենաներ չկան։
+          Դեռ ընտրված հայտարարություններ չկան։
         </p>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {favourites.map((car) => (
-            <HomeCars
-              key={car.title}
-              url={car.url}
-              title={car.title}
-              description={car.description}
-              isFavourite={true}
-              onToggleFavourite={() => removeFavourite(car.title)}
-            />
-          ))}
+          {favourites.map((item) => {
+            if (item.type === "bernatar") {
+              return (
+                <HomeBernatar
+                  key={item.url}
+                  url={item.url}
+                  title={item.title}
+                  description={item.description}
+                  isFavourite={true}
+                  onToggleFavourite={() => removeFavourite(item.url)}
+                />
+              );
+            }
+
+            if (item.description.includes("բնակարան")) {
+              return (
+                <HomeHouses
+                  key={item.url}
+                  url={item.url}
+                  title={item.title}
+                  description={item.description}
+                  isFavourite={true}
+                  onToggleFavourite={() => removeFavourite(item.url)}
+                />
+              );
+            }
+
+            return (
+              <HomeCars
+                key={item.url}
+                url={item.url}
+                title={item.title}
+                description={item.description}
+                isFavourite={true}
+                onToggleFavourite={() => removeFavourite(item.url)}
+              />
+            );
+          })}
         </div>
       )}
     </div>
