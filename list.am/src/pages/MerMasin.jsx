@@ -42,6 +42,10 @@ export default function MerMasin() {
           Մեր մասին
         </p>
 
+        <a href='/hajaxakiTrvoxHarcer.jsx'><h2  className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+          Հաճախակի տրվող հարցեր
+        </h2></a>
+
         
       </div>
 
