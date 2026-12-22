@@ -22,6 +22,10 @@ export default function MerMasin() {
           Մեր մասին
         </h2></a>
 
+        <p className="text-lg font-bold text-black mb-5">
+          Հաճախակի տրվող հարցեր
+        </p>
+
         
       </div>
 
