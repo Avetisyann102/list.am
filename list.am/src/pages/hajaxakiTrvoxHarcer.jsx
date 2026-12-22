@@ -25,6 +25,9 @@ export default function MerMasin() {
         <h1 className='text-2xl mb-3'>Ինչպես կարելի է փոփոխել արդեն տեղադրված հայտարարությունը</h1>
         <p className='text-base leading-7 mb-5'>Անհրաժեշտ փոփոխություններ կատարելու համար կարող եք օգտվել ամեն հայտարարության համար հասանելի «Փոփոխել» գործառույթից:</p>
         
+        <h1 className='text-2xl mb-3'>Ինչպես բարձրացնել հայտարարությունը ցուցակում</h1>
+        <p className='text-base leading-7 mb-5'>Ձեր հայտարարությունների էջում սեղմեք «Թարմացնել» կոճակը, ինչը նորից կտեղափոխի հայտարարությունը դեպի ցուցակի սկիզբ:</p>
+        
         
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
