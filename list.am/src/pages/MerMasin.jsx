@@ -46,7 +46,9 @@ export default function MerMasin() {
           Հաճախակի տրվող հարցեր
         </h2></a>
 
-        
+        <a href='/haytararutyunneriHraparakmanKanonner.jsx'><h2  className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+          Հայտարարությունների հրապարակման կանոններ
+        </h2></a>
       </div>
 
     </div>
