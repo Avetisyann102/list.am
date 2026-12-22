@@ -22,6 +22,9 @@ export default function MerMasin() {
         <h1 className='text-2xl mb-3'>Ինչպես հայտարարություն տեղադրել List.am-ում</h1>
         <p className='text-base leading-7 mb-5'>Հայտարարություն տեղադրելը շատ հեշտ է: Անհրաժեշտ է սեղմել <a href="https://www.list.am/login?next=%2Fadd" className="text-blue-500 underline">«Տեղադրել հայտարարություն»</a>«Տեղադրել հայտարարություն»<a/> կոճակը էջի վերին մասում և հետևել հաջորդող հրահանգներին:</p>
         
+        <h1 className='text-2xl mb-3'>Ինչպես կարելի է փոփոխել արդեն տեղադրված հայտարարությունը</h1>
+        <p className='text-base leading-7 mb-5'>Անհրաժեշտ փոփոխություններ կատարելու համար կարող եք օգտվել ամեն հայտարարության համար հասանելի «Փոփոխել» գործառույթից:</p>
+        
         
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
