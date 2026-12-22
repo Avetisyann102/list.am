@@ -10,13 +10,15 @@ export default function MerMasin() {
         <p className="text-sm text-gray-500 mb-5">
           <a className='hover:text-blue-500' href='/'>Գլխավոր</a>　›　<a className='hover:text-blue-500' href='/information'>Տեղեկանք</a>　›　Ընդհանուր տեղեկություններ
         </p>
-        
+        <h1 className="text-3xl font-bold mb-6">
+          Մեր մասին
+        </h1>
 
 
 
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
-
+        
       </div>
 
     </div>
