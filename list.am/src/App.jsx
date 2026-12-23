@@ -4,13 +4,13 @@ import Footer from "./components/footer/footer";
 import Home from "./pages/home.jsx";
 import Information from "./pages/Information.jsx";
 import Favourite from "./pages/favourite.jsx";
-import HetadardzKap from "./pages/hetadardzKap.jsx";
-import MerMasin from "./pages/MerMasin.jsx";
-import HajaxakiTrvoxHarcer from "./pages/hajaxakiTrvoxHarcer.jsx";
-import HaytarautyunneriHraparakmanKanonner from "./pages/haytararutyunneriHraparakmanKanonner.jsx";
-import OgtagorcmanPaymanner from "./pages/ogtagorcmanPaymanner.jsx";
-import GaxtniutyanQaxaqakanutyun from "./pages/gaxtniutyanQaxaqakanutyun.jsx";
-import AnsharjGuyq from "./pages/ansharjGuyq.jsx"
+import HetadardzKap from "./pages/informationPages/hetadardzKap.jsx";
+import MerMasin from "./pages/informationPages/MerMasin.jsx";
+import HajaxakiTrvoxHarcer from "./pages/informationPages/hajaxakiTrvoxHarcer.jsx";
+import HaytarautyunneriHraparakmanKanonner from "./pages/informationPages/haytararutyunneriHraparakmanKanonner.jsx";
+import OgtagorcmanPaymanner from "./pages/informationPages/ogtagorcmanPaymanner.jsx";
+import GaxtniutyanQaxaqakanutyun from "./pages/informationPages/gaxtniutyanQaxaqakanutyun.jsx";
+import AnsharjGuyq from "./pages/categoryPages/ansharjGuyq.jsx"
 import "./App.css";
 
 function App() {
