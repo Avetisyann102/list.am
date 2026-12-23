@@ -81,6 +81,38 @@ export default function gaxtniutyanQaxaqakanutyun() {
 
       </div>
       <div className="hidden md:block w-[30%] border-l border-gray-200 pl-5">
+        <a href="/information">
+          <h2 className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+            Տեղեկանք
+          </h2>
+        </a>
+
+        <a href="/MerMasin.jsx">
+          <h2 className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+            Մեր մասին
+          </h2>
+        </a>
+        
+        <a href="/hajaxakiTrvoxHarcer.jsx">
+          <h2 className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+            Հաճախակի տրվող հարցեր
+          </h2>
+        </a>
+
+        <a href="/haytararutyunneriHraparakmanKanonner.jsx">
+          <h2 className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+            Հայտարարությունների հրապարակման կանոններ
+          </h2>
+        </a>
+
+        <a href="/ogtagorcmanPaymanner.jsx">
+          <h2 className="text-gray-500 font-bold cursor-pointer hover:text-blue-600">
+            Օգտագործման պայմաններ
+          </h2>
+        </a>
+        <p className="text-lg font-bold text-black mb-5">
+            Գաղտնիության քաղաքականություն
+          </p>
         
       </div>
     </div>
