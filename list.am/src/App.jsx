@@ -10,6 +10,7 @@ import HajaxakiTrvoxHarcer from "./pages/hajaxakiTrvoxHarcer.jsx";
 import HaytarautyunneriHraparakmanKanonner from "./pages/haytararutyunneriHraparakmanKanonner.jsx";
 import OgtagorcmanPaymanner from "./pages/ogtagorcmanPaymanner.jsx";
 import GaxtniutyanQaxaqakanutyun from "./pages/gaxtniutyanQaxaqakanutyun.jsx";
+import AnsharjGuyq from "./pages/ansharjGuyq.jsx"
 import "./App.css";
 
 function App() {
@@ -40,6 +41,10 @@ function App() {
             <Route
               path="/gaxtniutyanQaxaqakanutyun.jsx"
               element={<GaxtniutyanQaxaqakanutyun />}
+            />
+            <Route
+              path="/ansharjGuyq.jsx"
+              element={<AnsharjGuyq/>}
             />
           </Routes>
         </main>
