@@ -11,6 +11,11 @@ import HaytarautyunneriHraparakmanKanonner from "./pages/informationPages/haytar
 import OgtagorcmanPaymanner from "./pages/informationPages/ogtagorcmanPaymanner.jsx";
 import GaxtniutyanQaxaqakanutyun from "./pages/informationPages/gaxtniutyanQaxaqakanutyun.jsx";
 import AnsharjGuyq from "./pages/categoryPages/ansharjGuyq.jsx"
+import Transport from "./pages/categoryPages/transport.jsx"
+import Pahestamaser from "./pages/categoryPages/pahestamaser.jsx"
+import Elektronika from "./pages/categoryPages/elektronika.jsx"
+import Ashxatanq from "./pages/categoryPages/ashxatanq.jsx"
+import Carayutyunner from "./pages/categoryPages/carayutyunner.jsx"
 import "./App.css";
 
 function App() {
@@ -45,6 +50,26 @@ function App() {
             <Route
               path="/ansharjGuyq.jsx"
               element={<AnsharjGuyq/>}
+            />
+            <Route
+              path="/transport.jsx"
+              element={<Transport/>}
+            />
+            <Route
+              path="/pahestamaser.jsx"
+              element={<Pahestamaser/>}
+            />
+            <Route
+              path="/elektronika.jsx"
+              element={<Elektronika/>}
+            />
+            <Route
+              path="/ashxatanq.jsx"
+              element={<Ashxatanq/>}
+            />
+            <Route
+              path="/carayutyunner.jsx"
+              element={<Carayutyunner/>}
             />
           </Routes>
         </main>
