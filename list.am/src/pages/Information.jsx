@@ -30,7 +30,7 @@ export default function Information() {
               Օգտագործման պայմաններ
             </p>
           </a>
-          <a href="/gaxtniutyanQaxaqakanutyun">
+          <a href="/gaxtniutyanQaxaqakanutyun.jsx">
             <p className="text-black hover:text-blue-500">
               Գաղտնիության քաղաքականություն
             </p>
