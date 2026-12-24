@@ -23,6 +23,7 @@ export default function login() {
         </div>
         <div className="flex items-center flex-col gap-5">
             <p className='flex g-10 p-2 rounded-lg items-center bg-blue-200'><span><img src="https://www.list.am/img/redesign/icons/verified-user-green.svg" alt="" /></span>Հաստատված օգտատեր</p>
+            <p >Առանձնացեք imID նշանով</p>
             
         </div>
         
