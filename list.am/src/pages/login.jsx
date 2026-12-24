@@ -21,10 +21,11 @@ export default function login() {
             Մուտք
         </button>
         </div>
+
         <div className="flex items-center flex-col gap-5">
             <p className='flex g-10 p-2 rounded-lg items-center bg-blue-200'><span><img src="https://www.list.am/img/redesign/icons/verified-user-green.svg" alt="" /></span>Հաստատված օգտատեր</p>
             <p >Առանձնացեք imID նշանով</p>
-            <button className='text-white w-100 p-3 rounded-lg border border-[#072F31] bg-[#072F31]'>
+            <button className='text-white w-100 p-3 rounded-lg border border-[#072F31] bg-[#072F31] hover:border-[#113436] hover:bg-[#113436]'>
                 Մուտք
             </button>
             <p>կամ</p>
@@ -34,6 +35,11 @@ export default function login() {
                 <img src="https://www.list.am/img/social-login/mailru.svg" alt="" />
                 <img src="https://www.list.am/img/social-login/mailru.svg" alt="" />
                 <img src="https://www.list.am/img/social-login/yandex.svg" alt="" />
+            </div>
+            
+            <div className='flex items-center flex-col p-15 gap-5'>
+                <p>Դեռ գրանցված չե՞ք</p>
+                
             </div>
         </div>
         
