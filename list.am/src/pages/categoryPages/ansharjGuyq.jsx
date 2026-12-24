@@ -46,7 +46,15 @@ export default function AnsharjGuyq() {
 
           </div>
 
-          
+          <p className="text-sm text-gray-500 mb-3">
+            Ընտրեք գործարքի տեսակը
+          </p>
+
+          <div className="flex gap-3">
+
+            
+
+          </div>
         </div>
 
         
