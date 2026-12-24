@@ -36,6 +36,10 @@ export default function AnsharjGuyq() {
               Հայաստան
             </p>
 
+            <button className="h-[44px] px-5 mx-1 rounded-xl bg-blue-50 text-blue-600 font-semibold hover:bg-blue-100 flex items-center justify-center">
+              <CiMap size={22} />
+            </button>
+
             
 
           </div>
