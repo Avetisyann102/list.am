@@ -93,7 +93,7 @@ export default function AnsharjGuyq() {
         <h2 className="text-xl font-bold text-gray-900 mb-6">
           Թոփ հայտարարություններ
         </h2>
-        
+        <HomeHousesCards/>
       </div>
     </div>
   );
