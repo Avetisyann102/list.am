@@ -27,7 +27,10 @@ export default function login() {
             <button className='text-white w-100 p-3 rounded-lg border border-[#072F31] bg-[#072F31]'>
                 Մուտք
             </button>
-            
+            <p>կամ</p>
+            <div className='flex gap-4'>
+                <img src="https://www.list.am/img/social-login/google.svg" alt="" />
+            </div>
         </div>
         
     </div>
