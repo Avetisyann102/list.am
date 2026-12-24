@@ -82,7 +82,13 @@ export default function Transport() {
 
         </div>
 
-        
+        <div className="mt-12">
+          <h2 className="text-lg font-bold mb-4">
+            Հաճախ որոնված
+          </h2>
+
+          
+        </div>
 
         
       </div>
