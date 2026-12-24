@@ -39,7 +39,9 @@ export default function login() {
             
             <div className='flex items-center flex-col p-15 gap-5'>
                 <p>Դեռ գրանցված չե՞ք</p>
-                
+                <button className='text-blue-500 w-100 p-3 rounded-lg border border-blue-100 bg-blue-100 hover:border-blue-200 hover:bg-blue-200'>
+                    Գրանցում
+                </button>
             </div>
         </div>
         
