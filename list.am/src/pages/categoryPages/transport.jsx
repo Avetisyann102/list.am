@@ -99,6 +99,9 @@ export default function Transport() {
           </div>
         </div>
 
+        <h2 className="text-lg font-bold mt-12 mb-5">
+          Ընտրված
+        </h2>
         
       </div>
     </div>
