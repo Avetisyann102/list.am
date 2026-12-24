@@ -90,6 +90,9 @@ export default function AnsharjGuyq() {
           </div>
         </div>
 
+        <h2 className="text-xl font-bold text-gray-900 mb-6">
+          Թոփ հայտարարություններ
+        </h2>
         
       </div>
     </div>
