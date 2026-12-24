@@ -87,7 +87,16 @@ export default function Transport() {
             Հաճախ որոնված
           </h2>
 
-          
+          <div className="flex flex-wrap gap-2">
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ Մինչև $10,000</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ 2015-ից սկսած</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ Toyota Camry</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ Mercedes-Benz E-Class</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ Kia Forte</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ Niva</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ Ford Transit</p>
+            <p className="bg-[#f5f5f5] rounded-lg px-4 py-2 text-sm">↗ BMW 3 Series</p>
+          </div>
         </div>
 
         
