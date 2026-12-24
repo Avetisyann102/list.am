@@ -32,6 +32,10 @@ export default function AnsharjGuyq() {
               Գին
             </p>
 
+            <p className="flex-[1.2] min-w-0 px-4 text-gray-800">
+              Հայաստան
+            </p>
+
             
 
           </div>
