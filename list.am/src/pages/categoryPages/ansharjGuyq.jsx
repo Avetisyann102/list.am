@@ -14,7 +14,17 @@ export default function AnsharjGuyq() {
             Գտեք ձեր տունը
           </h2>
 
-          
+          <div className="flex items-center w-full border border-gray-200 rounded-xl overflow-hidden mb-7 h-[53px]">
+
+            <p className="flex-1 min-w-0 px-4 border-r border-gray-200 text-gray-800">
+              Գնել
+            </p>
+
+            <p className="flex-[1.4] min-w-0 px-4 border-r border-gray-200 text-gray-800">
+              Բնակարաններ
+            </p>
+
+            
 
           </div>
 
@@ -23,6 +33,6 @@ export default function AnsharjGuyq() {
 
         
       </div>
-    
+    </div>
   );
 }
