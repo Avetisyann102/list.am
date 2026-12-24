@@ -10,12 +10,13 @@ import HajaxakiTrvoxHarcer from "./pages/informationPages/hajaxakiTrvoxHarcer.js
 import HaytarautyunneriHraparakmanKanonner from "./pages/informationPages/haytararutyunneriHraparakmanKanonner.jsx";
 import OgtagorcmanPaymanner from "./pages/informationPages/ogtagorcmanPaymanner.jsx";
 import GaxtniutyanQaxaqakanutyun from "./pages/informationPages/gaxtniutyanQaxaqakanutyun.jsx";
-import AnsharjGuyq from "./pages/categoryPages/ansharjGuyq.jsx"
-import Transport from "./pages/categoryPages/transport.jsx"
-import Pahestamaser from "./pages/categoryPages/pahestamaser.jsx"
-import Elektronika from "./pages/categoryPages/elektronika.jsx"
-import Ashxatanq from "./pages/categoryPages/ashxatanq.jsx"
-import Carayutyunner from "./pages/categoryPages/carayutyunner.jsx"
+import AnsharjGuyq from "./pages/categoryPages/ansharjGuyq.jsx";
+import Transport from "./pages/categoryPages/transport.jsx";
+import Pahestamaser from "./pages/categoryPages/pahestamaser.jsx";
+import Elektronika from "./pages/categoryPages/elektronika.jsx";
+import Ashxatanq from "./pages/categoryPages/ashxatanq.jsx";
+import Carayutyunner from "./pages/categoryPages/carayutyunner.jsx";
+import Login from "./pages/login.jsx";
 import "./App.css";
 
 function App() {
@@ -31,46 +32,17 @@ function App() {
             <Route path="/favourite.jsx" element={<Favourite />} />
             <Route path="/hetadardzKap" element={<HetadardzKap />} />
             <Route path="/MerMasin.jsx" element={<MerMasin />} />
-            <Route
-              path="/hajaxakiTrvoxHarcer.jsx"
-              element={<HajaxakiTrvoxHarcer />}
-            />
-            <Route
-              path="/haytararutyunneriHraparakmanKanonner.jsx"
-              element={<HaytarautyunneriHraparakmanKanonner />}
-            />
-            <Route
-              path="/ogtagorcmanPaymanner.jsx"
-              element={<OgtagorcmanPaymanner />}
-            />
-            <Route
-              path="/gaxtniutyanQaxaqakanutyun.jsx"
-              element={<GaxtniutyanQaxaqakanutyun />}
-            />
-            <Route
-              path="/ansharjGuyq.jsx"
-              element={<AnsharjGuyq/>}
-            />
-            <Route
-              path="/transport.jsx"
-              element={<Transport/>}
-            />
-            <Route
-              path="/pahestamaser.jsx"
-              element={<Pahestamaser/>}
-            />
-            <Route
-              path="/elektronika.jsx"
-              element={<Elektronika/>}
-            />
-            <Route
-              path="/ashxatanq.jsx"
-              element={<Ashxatanq/>}
-            />
-            <Route
-              path="/carayutyunner.jsx"
-              element={<Carayutyunner/>}
-            />
+            <Route path="/hajaxakiTrvoxHarcer.jsx" element={<HajaxakiTrvoxHarcer />}/>
+            <Route path="/haytararutyunneriHraparakmanKanonner.jsx"element={<HaytarautyunneriHraparakmanKanonner />}/>
+            <Route path="/ogtagorcmanPaymanner.jsx" element={<OgtagorcmanPaymanner />}/>
+            <Route path="/gaxtniutyanQaxaqakanutyun.jsx" element={<GaxtniutyanQaxaqakanutyun />}/>
+            <Route path="/ansharjGuyq.jsx" element={<AnsharjGuyq />} />
+            <Route path="/transport.jsx" element={<Transport />} />
+            <Route path="/pahestamaser.jsx" element={<Pahestamaser />} />
+            <Route path="/elektronika.jsx" element={<Elektronika />} />
+            <Route path="/ashxatanq.jsx" element={<Ashxatanq />} />
+            <Route path="/carayutyunner.jsx" element={<Carayutyunner />} />
+            <Route path="/login" element={<Login />} />
           </Routes>
         </main>
 

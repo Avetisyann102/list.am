@@ -15,7 +15,7 @@ export default function Header() {
             Ստեղծել Ձեր խանութը
           </a>
 
-          <a href="#" className="hover:underline">
+          <a href="/login" className="hover:underline">
             Նույնականացում
           </a>
 
