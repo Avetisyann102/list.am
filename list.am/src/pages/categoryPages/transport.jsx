@@ -8,6 +8,13 @@ export default function Transport() {
 
         <div className="flex gap-3 h-[220px]">
 
+          <div className="flex-[1.1] min-w-0 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
+            <p className="relative z-10 font-semibold text-sm">
+              Մարդատար մեքենաներ
+            </p>
+            <img src="https://www.list.am/img/redesign/vehicles-landing/tile-passenger-cars.png" alt="" className="absolute bottom-0 right-0 w-full h-[110px] object-contain" />
+          </div>
+
           
 
         </div>
