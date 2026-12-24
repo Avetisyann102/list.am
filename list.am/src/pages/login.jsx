@@ -11,7 +11,11 @@ export default function login() {
             type="text"
             placeholder="Հեռախոս կամ էլ․փոստ"
         />
-        
+        <input
+            className="w-100 p-3 rounded-lg border border-gray-300 bg-gray-100"
+            type="text"
+            placeholder="Գաղտնաբառ"
+        />
     </div>
   )
 }
