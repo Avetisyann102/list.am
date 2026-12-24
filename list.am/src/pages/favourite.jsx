@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
-import HomeCars from "../components/HomeCars";
-import HomeHouses from "../components/HomeHouses";
-import HomeBernatar from "../components/HomeBernatr";
-import HomeGips from "../components/HomeGips";
-import HomePhones from "../components/HomePhones";
+import HomeCars from "../components/HomeSalesCards/HomeCars";
+import HomeHouses from "../components/HomeSalesCards/HomeHouses";
+import HomeBernatar from "../components/HomeSalesCards/HomeBernatr";
+import HomeGips from "../components/HomeSalesCards/HomeGips";
+import HomePhones from "../components/HomeSalesCards/HomePhones";
 
 export default function Favourite() {
   const [favourites, setFavourites] = useState([]);

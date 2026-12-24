@@ -1,11 +1,11 @@
 import React from "react";
 import Category from "../components/Category";
 import BiznesPages from "../components/BiznesPages";
-import HomeCarsCards from "../components/HomeCarsCards";
-import HomeHousesCards from "../components/HomeHousesCards";
-import HomeGipsCards from "../components/HomeGipsCards";
-import HomeBernatarCards from "../components/HomeBernatarCards";
-import HomePhonesCards from "../components/HomePhonesCards";
+import HomeCarsCards from "../components/HomeSalesCards/HomeCarsCards";
+import HomeHousesCards from "../components/HomeSalesCards/HomeHousesCards";
+import HomeGipsCards from "../components/HomeSalesCards/HomeGipsCards";
+import HomeBernatarCards from "../components/HomeSalesCards/HomeBernatarCards";
+import HomePhonesCards from "../components/HomeSalesCards/HomePhonesCards";
 
 export default function Home() {
   return (
