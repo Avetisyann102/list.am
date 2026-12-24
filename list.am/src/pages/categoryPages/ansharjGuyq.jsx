@@ -24,6 +24,14 @@ export default function AnsharjGuyq() {
               Բնակարաններ
             </p>
 
+            <p className="flex-[1.2] min-w-0 px-4 border-r border-gray-200 text-gray-800">
+              Սենյակներ
+            </p>
+
+            <p className="flex-1 min-w-0 px-4 border-r border-gray-200 text-gray-800">
+              Գին
+            </p>
+
             
 
           </div>
