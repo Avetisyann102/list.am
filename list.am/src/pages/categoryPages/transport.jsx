@@ -31,7 +31,12 @@ export default function Transport() {
             </div>
           </div>
 
-          
+          <div className="flex-1 min-w-0 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
+            <p className="relative z-10 font-semibold text-sm">
+              Պահեստամասեր և պարագաներ
+            </p>
+            <img src="https://www.list.am/img/redesign/vehicles-landing/tile-parts.png" alt="" className="absolute bottom-0 right-0 w-full h-[120px] object-contain" />
+          </div>
 
           
 
