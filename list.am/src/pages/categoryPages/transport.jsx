@@ -62,7 +62,12 @@ export default function Transport() {
               <img src="https://www.list.am/img/redesign/vehicles-landing/tile-water.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
             </div>
 
-            
+            <div className="flex-1 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
+              <p className="relative z-10 font-semibold text-sm">
+                Հեծանիվներ
+              </p>
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-bicycles.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+            </div>
           </div>
 
           
