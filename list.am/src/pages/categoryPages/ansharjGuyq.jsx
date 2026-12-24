@@ -80,7 +80,12 @@ export default function AnsharjGuyq() {
               <p className="mt-2 text-sm text-gray-900">Նորակառույց</p>
             </div>
 
-            
+            <div className="flex-1 min-w-0 text-center cursor-pointer">
+              <div className="h-[112px] bg-[#f5f5f5] rounded-xl flex items-center justify-center overflow-hidden">
+                <img src="	https://category-assets.list.am/category-illustrations/1453/tile-e147b6fe75aab2e4.webp" alt="" className="w-full h-full object-contain" />
+              </div>
+              <p className="mt-2 text-sm text-gray-900">Արտերկրում</p>
+            </div>
 
           </div>
         </div>
