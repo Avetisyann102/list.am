@@ -31,6 +31,8 @@ export default function login() {
             <div className='flex gap-4'>
                 <img src="https://www.list.am/img/social-login/google.svg" alt="" />
                 <img src="https://www.list.am/img/social-login/fb.svg" alt="" />
+                <img src="https://www.list.am/img/social-login/mailru.svg" alt="" />
+                <img src="https://www.list.am/img/social-login/mailru.svg" alt="" />
                 </div>
         </div>
         
