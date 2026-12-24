@@ -30,7 +30,8 @@ export default function login() {
             <p>կամ</p>
             <div className='flex gap-4'>
                 <img src="https://www.list.am/img/social-login/google.svg" alt="" />
-            </div>
+                <img src="https://www.list.am/img/social-login/fb.svg" alt="" />
+                </div>
         </div>
         
     </div>
