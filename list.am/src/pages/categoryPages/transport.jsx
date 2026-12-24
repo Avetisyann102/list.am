@@ -54,7 +54,16 @@ export default function Transport() {
             </div>
           </div>
 
-          
+          <div className="flex-1 min-w-0 flex flex-col gap-3">
+            <div className="flex-1 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
+              <p className="relative z-10 font-semibold text-sm">
+                Ջրային տրանսպորտ
+              </p>
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-water.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+            </div>
+
+            
+          </div>
 
           
 
