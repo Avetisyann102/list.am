@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 
 export default function login() {
   return (
-    <div className="flex items-center flex-col p-15 gap-5">
+    <div className="flex items-center flex-col gap-5">
+        <div className="flex items-center flex-col p-15 gap-5">
         <h1 className="text-2xl">List.am Մուտք</h1>
 
         <input
@@ -16,6 +17,15 @@ export default function login() {
             type="text"
             placeholder="Գաղտնաբառ"
         />
+        <button className='text-white w-100 p-3 rounded-lg border border-blue-600 bg-blue-600'>
+            Մուտք
+        </button>
+        </div>
+        <div className="flex items-center flex-col gap-5">
+            <p className='flex g-10 p-2 rounded-lg items-center bg-blue-200'><span><img src="https://www.list.am/img/redesign/icons/verified-user-green.svg" alt="" /></span>Հաստատված օգտատեր</p>
+            
+        </div>
+        
     </div>
   )
 }

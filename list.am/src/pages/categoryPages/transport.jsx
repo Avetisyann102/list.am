@@ -4,15 +4,15 @@ import React from "react";
 export default function Transport() {
   return (
     <div className="w-full min-h-screen bg-white">
-      <div className="max-w-[1140px] mx-auto px-5 pt-3">
+      <div className="max-w-285 mx-auto px-5 pt-3">
 
-        <div className="flex gap-3 h-[220px]">
+        <div className="flex gap-3 h-55]">
 
           <div className="flex-[1.1] min-w-0 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
             <p className="relative z-10 font-semibold text-sm">
               Մարդատար մեքենաներ
             </p>
-            <img src="https://www.list.am/img/redesign/vehicles-landing/tile-passenger-cars.png" alt="" className="absolute bottom-0 right-0 w-full h-[110px] object-contain" />
+            <img src="https://www.list.am/img/redesign/vehicles-landing/tile-passenger-cars.png" alt="" className="absolute bottom-0 right-0 w-full h-27.5 object-contain" />
           </div>
 
           <div className="flex-1 min-w-0 flex flex-col gap-3">
@@ -20,14 +20,14 @@ export default function Transport() {
               <p className="relative z-10 font-semibold text-sm">
                 Նոր մեքենաներ
               </p>
-              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-new-cars.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-new-cars.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-16.5 object-contain" />
             </div>
 
             <div className="flex-1 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
               <p className="relative z-10 font-semibold text-sm">
                 Հիբրիդ և էլեկտրական
               </p>
-              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-hybrid-electric.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-hybrid-electric.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-16.5 object-contain" />
             </div>
           </div>
 
@@ -35,7 +35,7 @@ export default function Transport() {
             <p className="relative z-10 font-semibold text-sm">
               Պահեստամասեր և պարագաներ
             </p>
-            <img src="https://www.list.am/img/redesign/vehicles-landing/tile-parts.png" alt="" className="absolute bottom-0 right-0 w-full h-[120px] object-contain" />
+            <img src="https://www.list.am/img/redesign/vehicles-landing/tile-parts.png" alt="" className="absolute bottom-0 right-0 w-full h-30 object-contain" />
           </div>
 
           <div className="flex-1 min-w-0 flex flex-col gap-3">
@@ -43,14 +43,14 @@ export default function Transport() {
               <p className="relative z-10 font-semibold text-sm">
                 Բեռնատարներ
               </p>
-              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-trucks.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-trucks.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-16.5 object-contain" />
             </div>
 
             <div className="flex-1 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
               <p className="relative z-10 font-semibold text-sm">
                 Մոտոցիկլետներ
               </p>
-              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-moto.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-moto.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-16.5 object-contain" />
             </div>
           </div>
 
@@ -59,14 +59,14 @@ export default function Transport() {
               <p className="relative z-10 font-semibold text-sm">
                 Ջրային տրանսպորտ
               </p>
-              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-water.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-water.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-16.5 object-contain" />
             </div>
 
             <div className="flex-1 bg-[#f5f5f5] rounded-xl overflow-hidden relative p-3">
               <p className="relative z-10 font-semibold text-sm">
                 Հեծանիվներ
               </p>
-              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-bicycles.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-[65px] object-contain" />
+              <img src="https://www.list.am/img/redesign/vehicles-landing/tile-bicycles.png" alt="" className="absolute bottom-0 right-0 w-[80%] h-16.5 object-contain" />
             </div>
           </div>
 
@@ -77,7 +77,7 @@ export default function Transport() {
             <p className="relative z-10 text-xs mt-3">
               Տեղադրեք հայտարարությունը մեկ քայլ առաջ։
             </p>
-            <img src="https://www.list.am/img/redesign/vehicles-landing/luxe-car.png" alt="" className="absolute bottom-0 right-0 w-full h-[110px] object-contain" />
+            <img src="https://www.list.am/img/redesign/vehicles-landing/luxe-car.png" alt="" className="absolute bottom-0 right-0 w-full h-27.5 object-contain" />
           </div>
 
         </div>
