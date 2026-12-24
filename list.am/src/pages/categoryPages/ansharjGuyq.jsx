@@ -40,7 +40,9 @@ export default function AnsharjGuyq() {
               <CiMap size={22} />
             </button>
 
-            
+            <button className="h-[44px] px-5 mr-1 rounded-xl bg-blue-50 text-blue-600 font-semibold whitespace-nowrap hover:bg-blue-100">
+              Ցուցադրել 22 000+
+            </button>
 
           </div>
 
