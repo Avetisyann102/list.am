@@ -10,27 +10,27 @@ let data = [
   {
     title: "Տրանսպորտ",
     url: "https://www.list.am/img/redesign/home/tiles/new-year/vehicles.webp",
-    href: "/"
+    href: "/transport.jsx"
   },
   {
     title: "Պահեստամասեր և աքսեսուարներ",
     url: "https://www.list.am/img/redesign/home/tiles/new-year/autoparts-2.webp",
-    href: "/"
+    href: "/pahestamaser.jsx"
   },
   {
     title: "Էլեկտրոնիկա",
     url: "https://www.list.am/img/redesign/home/tiles/new-year/electronics-2.webp",
-    href: "/"
+    href: "/elektronika.jsx"
   },
   {
     title: "Աշխատանք",
     url: "https://www.list.am/img/redesign/home/tiles/new-year/jobs.webp",
-    href: "/"
+    href: "/ashxatanq.jsx"
   },
   {
     title: "Ծառայություններ",
     url: "https://www.list.am/img/redesign/home/tiles/new-year/services.webp",
-    href: "/"
+    href: "/carayutyunner.jsx"
   },
 ];
 
