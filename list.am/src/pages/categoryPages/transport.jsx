@@ -70,7 +70,15 @@ export default function Transport() {
             </div>
           </div>
 
-          
+          <div className="flex-1 min-w-0 bg-[#202020] rounded-xl p-4 text-white relative overflow-hidden">
+            <p className="relative z-10 font-bold text-lg">
+              Պրեմիում
+            </p>
+            <p className="relative z-10 text-xs mt-3">
+              Տեղադրեք հայտարարությունը մեկ քայլ առաջ։
+            </p>
+            <img src="https://www.list.am/img/redesign/vehicles-landing/luxe-car.png" alt="" className="absolute bottom-0 right-0 w-full h-[110px] object-contain" />
+          </div>
 
         </div>
 
