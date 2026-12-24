@@ -52,6 +52,13 @@ export default function AnsharjGuyq() {
 
           <div className="flex gap-3">
 
+            <div className="flex-1 min-w-0 text-center cursor-pointer">
+              <div className="h-[112px] bg-[#f5f5f5] rounded-xl flex items-center justify-center overflow-hidden">
+                <img src="https://category-assets.list.am/category-illustrations/62/tile-def7c3ddb4e8b8ff.webp" alt="" className="w-full h-full object-contain" />
+              </div>
+              <p className="mt-2 text-sm text-gray-900">Վաճառք</p>
+            </div>
+
             
 
           </div>
