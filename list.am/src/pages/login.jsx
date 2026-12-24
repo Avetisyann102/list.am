@@ -33,7 +33,8 @@ export default function login() {
                 <img src="https://www.list.am/img/social-login/fb.svg" alt="" />
                 <img src="https://www.list.am/img/social-login/mailru.svg" alt="" />
                 <img src="https://www.list.am/img/social-login/mailru.svg" alt="" />
-                </div>
+                <img src="https://www.list.am/img/social-login/yandex.svg" alt="" />
+            </div>
         </div>
         
     </div>
