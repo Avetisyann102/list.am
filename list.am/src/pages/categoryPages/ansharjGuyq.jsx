@@ -66,6 +66,13 @@ export default function AnsharjGuyq() {
               <p className="mt-2 text-sm text-gray-900">Երկարաժամկետ</p>
             </div>
 
+            <div className="flex-1 min-w-0 text-center cursor-pointer">
+              <div className="h-[112px] bg-[#f5f5f5] rounded-xl flex items-center justify-center overflow-hidden">
+                <img src="	https://category-assets.list.am/category-illustrations/222/tile-3162f58d4c275690.webp" alt="" className="w-full h-full object-contain" />
+              </div>
+              <p className="mt-2 text-sm text-gray-900">Օրավարձով</p>
+            </div>
+
             
 
           </div>
